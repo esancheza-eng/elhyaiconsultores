@@ -690,6 +690,7 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
 .ptab[aria-selected=true]{background:var(--ink);color:#fff}
 .ptab[aria-selected=true] small{color:var(--soft)}
 .ptab[aria-selected=true] .ic{color:var(--gold)}
+#juridico{scroll-margin-top:90px}
 .svc-head.sub{margin-bottom:2.4rem}.svc-head.sub .h2{font-size:clamp(1.8rem,3.4vw,2.8rem)}
 @media (max-width:760px){.doors-grid,.ptabs{grid-template-columns:1fr}.door-txt{max-width:100%}.door::before{background:linear-gradient(0deg,rgba(5,7,15,.95) 30%,rgba(5,7,15,.55) 100%)}.door,.door-txt{min-height:260px}.ptabs{position:static}.ptab{padding:.8rem 1rem}}
 </style>
@@ -767,7 +768,7 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
     <ul class="nav-links">
       <li><a href="#about">Nosotros</a></li>
       <li><a href="#services" data-pane="C">Consultoría</a></li>
-      <li><a href="#especialidades" data-pane="L">Estudio Jurídico</a></li>
+      <li><a href="#juridico">Estudio Jurídico</a></li>
       <li><a href="#proyectos">Proyectos</a></li>
       <li><a href="#consultant">Equipo</a></li>
       <li><a href="#herramientas">Herramientas</a></li>
@@ -780,7 +781,7 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about" class="menu-link"><small>01</small>Nosotros</a>
   <a href="#services" class="menu-link" data-pane="C"><small>02</small>Consultoría</a>
-  <a href="#especialidades" class="menu-link" data-pane="L"><small>03</small>Estudio Jurídico</a>
+  <a href="#juridico" class="menu-link"><small>03</small>Estudio Jurídico</a>
   <a href="#proyectos" class="menu-link"><small>04</small>Proyectos</a>
   <a href="#methodology" class="menu-link"><small>05</small>Metodología</a>
   <a href="#consultant" class="menu-link"><small>06</small>Equipo y certificaciones</a>
@@ -1749,7 +1750,7 @@ function sendOrderToWhatsApp(){
     const id=a.getAttribute('href');if(id.length<2)return;
     const t=document.querySelector(id);if(!t)return;
     e.preventDefault();
-    if(lenis)lenis.scrollTo(t,{offset:id==='#home'?0:-20,duration:1.4});else t.scrollIntoView({behavior:reduced?'auto':'smooth'});
+    if(lenis)lenis.scrollTo(t,{offset:id==='#home'?0:(id==='#juridico'?-90:-20),duration:1.4});else t.scrollIntoView({behavior:reduced?'auto':'smooth'});
   }));
 
   /* ---------- Nav: ocultar al bajar, mostrar al subir ---------- */
