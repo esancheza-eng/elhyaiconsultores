@@ -19,9 +19,9 @@
 <meta property="og:image:alt" content="Christian Sánchez en la oficina de ElhyAi Consultores">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"ElhyAi Consultores","url":"https://www.elhyai.com/","image":"https://www.elhyai.com/compartir.jpg","logo":"https://www.elhyai.com/logo-elhyai-blanco.webp","email":"info@elhyai.com","telephone":"+593992530995","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"},"areaServed":"EC","founder":{"@type":"Person","name":"Christian Sánchez"},"department":{"@type":"LegalService","name":"ELHYAI Estudio Jurídico","telephone":"+593969554601","url":"https://www.elhyai.com/#juridico","image":"https://www.elhyai.com/retrato.jpg","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"}},"sameAs":["https://www.linkedin.com/in/esancheza","https://www.youtube.com/@elhychristiansanchezarreag5811"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ElhyAi Consultores","url":"https://www.elhyai.com/","image":"https://www.elhyai.com/compartir.jpg","logo":"https://www.elhyai.com/logo-elhyai-blanco.webp","email":"info@elhyai.com","telephone":"+593992530995","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"},"areaServed":"EC","founder":{"@type":"Person","name":"Christian Sánchez"},"department":{"@type":"LegalService","name":"ELHYAI Estudio Jurídico","telephone":"+593998132205","url":"https://www.elhyai.com/#juridico","image":"https://www.elhyai.com/retrato.jpg","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"}},"sameAs":["https://www.linkedin.com/in/esancheza","https://www.youtube.com/@elhychristiansanchezarreag5811"]}
 </script>
-<meta name="theme-color" content="#05070f">
+<meta name="theme-color" content="#070b16">
 
 <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
 <link rel="apple-touch-icon" href="favicon-elhyai.png">
@@ -42,28 +42,31 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="christian-oficina.webp">
+<link rel="preload" as="image" href="christian-portada.webp">
 
 <style>
 /* ================================================================
    BASE
    ================================================================ */
 :root{
-  --ink:#05070f;
-  --ink-2:#0a1020;
-  --ink-3:#111a30;
+  --ink:#070b16;
+  --ink-2:#0c1426;
+  --ink-3:#101d38;
   --line:rgba(255,255,255,.09);
   --line-2:rgba(255,255,255,.16);
   --blue:#2f6bff;
   --blue-2:#5b8cff;
-  --cyan:#62d8ff;
-  --gold:#e3b75b;
-  --gold-2:#f3d08a;
+  --cyan:#54b8ee;
+  --gold:#d4b063;
+  --gold-2:#e6cb8f;
   --paper:#f3f0e9;
   --paper-2:#e9e4d8;
   --text:#0d1424;
   --muted:#505a6d;
-  --soft:rgba(255,255,255,.72);
+  --soft:#b4bdcc;
+  --white:#f4f6fa;
+  --wrap:1240px;
+  --h1:3.62rem;
   --display:'Bricolage Grotesque',system-ui,sans-serif;
   --serif:'Instrument Serif',Georgia,serif;
   --body:'Manrope',system-ui,sans-serif;
@@ -79,12 +82,13 @@ html{-webkit-text-size-adjust:100%}
 html.lenis,html.lenis body{height:auto}
 .lenis.lenis-smooth{scroll-behavior:auto!important}
 [data-lenis-prevent]{overscroll-behavior:contain}
-body{font-family:var(--body);background:var(--ink);color:#fff;overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
+body{font-family:var(--body);background:var(--ink);color:var(--white);overflow-x:hidden;line-height:1.6;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}
 a{color:inherit}
 button{font-family:inherit}
 ::selection{background:var(--gold);color:var(--ink)}
-.wrap{width:min(1240px,90vw);margin:0 auto}
+.wrap{width:min(var(--wrap),90vw);margin:0 auto}
+@media (min-width:1600px){:root{--wrap:1360px;--h1:4.05rem}}
 .ic{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 .mono{font-family:var(--mono);font-size:.8rem;letter-spacing:.09em;text-transform:uppercase}
 .label{font-weight:600;display:inline-flex;align-items:center;gap:.6rem;font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold)}
@@ -125,21 +129,23 @@ html.has-cursor .cursor-dot,html.has-cursor .cursor-ring{opacity:1}
 /* ================================================================
    NAV
    ================================================================ */
-.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:1.1rem 0;transition:transform .5s var(--ease),background .4s,padding .4s}
-.nav.scrolled{background:rgba(5,7,15,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:.75rem 0;border-bottom:1px solid var(--line)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:1000;padding:.9rem 0;transition:transform .5s var(--ease),background .4s,padding .4s}
+.nav.scrolled{background:rgba(7,11,22,.94);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);padding:.6rem 0;border-bottom:1px solid var(--line)}
 .nav.hidden{transform:translateY(-110%)}
 .nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1.5rem}
 .brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;color:#fff}
-.brand-logo{height:46px;width:auto;transition:height .4s}
-.nav.scrolled .brand-logo{height:40px}
+.brand-logo{height:54px;width:auto;transition:height .4s}
+.nav.scrolled .brand-logo{height:44px}
 .foot-logo{height:64px}
 .ld-logo{height:52px;width:auto}
 .ld-top{align-items:center}
 .brand b{font-family:var(--display);font-weight:700;font-size:1.15rem;letter-spacing:-.02em}
 .brand b span{color:var(--gold)}
 .nav-links{display:flex;gap:.3rem;list-style:none;align-items:center}
-.nav-links a{display:block;padding:.5rem .85rem;text-decoration:none;font-size:.86rem;font-weight:500;color:var(--soft);border-radius:999px;transition:color .25s,background .25s}
-.nav-links a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.nav-links a{position:relative;display:block;padding:.7rem .9rem;text-decoration:none;font-size:.94rem;font-weight:500;color:#d3dae6;transition:color .25s}
+.nav-links a::after{content:'';position:absolute;left:.9rem;right:.9rem;bottom:.35rem;height:1.5px;background:var(--gold);transform:scaleX(0);transform-origin:left;transition:transform .35s var(--ease)}
+.nav-links a:hover::after,.nav-links a.here::after{transform:scaleX(1)}
+.nav-links a:hover{color:var(--white)}
 .nav-cta{display:inline-flex;align-items:center;gap:.5rem;padding:.65rem 1.15rem;border-radius:999px;background:#fff;color:var(--ink);text-decoration:none;font-weight:600;font-size:.86rem;transition:background .3s,color .3s}
 .nav-cta:hover{background:var(--gold)}
 .nav-cta .ic{width:16px;height:16px}
@@ -157,16 +163,17 @@ html.has-cursor .cursor-dot,html.has-cursor .cursor-ring{opacity:1}
 /* ================================================================
    BUTTONS
    ================================================================ */
-.btn{position:relative;display:inline-flex;align-items:center;gap:.7rem;padding:1.05rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;text-decoration:none;cursor:pointer;border:0;overflow:hidden;isolation:isolate;transition:color .45s var(--ease)}
+.btn{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:.7rem;min-height:54px;padding:.9rem 1.7rem;border-radius:999px;font-weight:600;font-size:1rem;text-decoration:none;cursor:pointer;border:0;overflow:hidden;isolation:isolate;transition:color .45s var(--ease)}
 .btn .ic{width:18px;height:18px;transition:transform .45s var(--ease)}
 .btn:hover .ic{transform:translateX(4px)}
 .btn::before{content:'';position:absolute;inset:0;z-index:-1;border-radius:inherit;transform:translateY(101%);transition:transform .55s var(--ease)}
 .btn:hover::before{transform:translateY(0)}
 .btn-gold{background:var(--gold);color:var(--ink)}
-.btn-gold::before{background:#fff}
-.btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px var(--line-2)}
-.btn-ghost::before{background:#fff}
-.btn-ghost:hover{color:var(--ink)}
+.btn-gold::before{background:var(--gold-2)}
+.btn-gold:hover{box-shadow:0 10px 30px -12px rgba(212,176,99,.6)}
+.btn-ghost{background:rgba(255,255,255,.035);color:var(--white);box-shadow:inset 0 0 0 1px rgba(212,220,235,.38)}
+.btn-ghost::before{background:rgba(255,255,255,.08)}
+.btn-ghost:hover{box-shadow:inset 0 0 0 1px var(--gold)}
 .btn-dark{background:var(--ink);color:#fff}
 .btn-dark::before{background:var(--blue)}
 .magnetic{will-change:transform}
@@ -174,48 +181,36 @@ html.has-cursor .cursor-dot,html.has-cursor .cursor-ring{opacity:1}
 /* ================================================================
    HERO
    ================================================================ */
-.hero{min-height:100vh;min-height:100svh;display:flex;align-items:center;padding:7rem 0 4rem;overflow:hidden;background:
-  radial-gradient(1200px 700px at 78% 30%,rgba(47,107,255,.22),transparent 60%),
-  radial-gradient(700px 500px at 10% 90%,rgba(227,183,91,.08),transparent 60%),var(--ink)}
-#particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.8}
-.hero-grid-floor{position:absolute;left:-10%;right:-10%;bottom:-30%;height:70%;background-image:linear-gradient(rgba(98,216,255,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(98,216,255,.09) 1px,transparent 1px);background-size:64px 64px;transform:perspective(700px) rotateX(62deg);mask-image:linear-gradient(to top,#000 10%,transparent 75%);-webkit-mask-image:linear-gradient(to top,#000 10%,transparent 75%);pointer-events:none}
-.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(2rem,4vw,4rem);align-items:center}
-.hero-eyebrow{display:inline-flex;align-items:center;gap:.7rem;padding:.45rem .9rem .45rem .5rem;border:1px solid var(--line-2);border-radius:999px;font-size:.84rem;color:var(--soft);background:rgba(255,255,255,.03);margin-bottom:1.8rem}
+.hero{padding:clamp(6.6rem,8.4vw,8.4rem) 0 2.4rem;overflow:hidden;background:
+  radial-gradient(1000px 640px at 80% 42%,rgba(47,107,255,.17),transparent 65%),var(--ink)}
+#particles{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:.3}
+
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(1.6rem,3vw,3rem);align-items:center}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.7rem;padding:.45rem .9rem .45rem .5rem;border:1px solid var(--line-2);border-radius:999px;font-size:.84rem;color:var(--soft);background:rgba(255,255,255,.03);margin-bottom:1.3rem}
 .hero-eyebrow .pill{background:var(--gold);color:var(--ink);font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;padding:.2rem .55rem;border-radius:999px;font-weight:500}
-.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.3rem,3.55vw,4rem);line-height:1.02;letter-spacing:-.045em;margin-bottom:1.6rem}
+.hero h1{font-family:var(--display);font-weight:700;font-size:clamp(2.4rem,4.2vw,var(--h1));line-height:1.04;letter-spacing:-.04em;margin-bottom:1.25rem}
 .hl-line{display:block;overflow:hidden;padding-bottom:.08em;margin-bottom:-.08em}
 .hl-line>span{display:inline-block}
 .hero h1 em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.02em;color:var(--gold-2)}
-.hero h1 .grad{background:linear-gradient(100deg,#fff 10%,var(--cyan) 55%,var(--blue-2) 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.hero-sub{font-size:clamp(1rem,1.2vw,1.1rem);color:var(--soft);max-width:540px;line-height:1.75;margin-bottom:2.2rem}
-.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:2.8rem}
-.hero-stats{display:flex;gap:clamp(1.5rem,3vw,3rem);padding-top:1.6rem;border-top:1px solid var(--line)}
-.hero-stats b{display:block;font-family:var(--display);font-size:clamp(1.6rem,2.4vw,2.2rem);font-weight:700;letter-spacing:-.03em;line-height:1}
-.hero-stats span{font-size:.84rem;color:var(--soft)}
+.hero h1 .grad{background:linear-gradient(100deg,#a9dcf7 0%,var(--cyan) 55%,var(--blue-2) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-sub{font-size:clamp(1rem,1.2vw,1.12rem);color:var(--soft);max-width:580px;line-height:1.65;margin-bottom:1.7rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.9rem}
+.hero-stats{display:flex;padding-top:1.4rem;border-top:1px solid var(--line-2)}
+.hero-stats>div{display:flex;align-items:center;gap:.75rem;padding-right:clamp(1rem,2vw,1.8rem)}
+.hero-stats>div+div{padding-left:clamp(1rem,2vw,1.8rem);border-left:1px solid var(--line-2)}
+.hero-stats b{font-family:var(--display);font-size:clamp(1.7rem,2.5vw,2.2rem);font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--gold-2)}
+.hero-stats span{font-size:.88rem;line-height:1.3;color:var(--soft);max-width:6.6em}
 /* hero art */
-.hero-art{position:relative;perspective:1200px;aspect-ratio:1/1.02;width:100%;max-width:560px;justify-self:center}
-.art-halo{position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(47,107,255,.55),rgba(98,216,255,.12) 45%,transparent 70%);filter:blur(30px);animation:halo 6s ease-in-out infinite}
-@keyframes halo{50%{transform:scale(1.08);opacity:.75}}
-.art-ring{position:absolute;inset:-2%;width:104%;height:104%;animation:spin 40s linear infinite;pointer-events:none}
-.art-ring.r2{inset:8%;width:84%;height:84%;animation-duration:26s;animation-direction:reverse}
+.hero-art{position:relative;perspective:1200px;aspect-ratio:1/1;width:100%;max-width:600px;justify-self:end}
+.art-halo{position:absolute;inset:-6%;border-radius:50%;background:radial-gradient(circle,rgba(47,107,255,.3),transparent 68%);filter:blur(34px)}
+
 @keyframes spin{to{transform:rotate(360deg)}}
-.art-card{position:absolute;inset:9% 6% 6% 6%;border-radius:var(--r);overflow:hidden;transform-style:preserve-3d;box-shadow:0 40px 100px -20px rgba(0,0,0,.8),0 0 0 1px rgba(255,255,255,.12),0 0 80px -10px rgba(47,107,255,.6);will-change:transform}
-.art-card img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;transform:scale(1.06)}
-.art-shine{position:absolute;inset:0;background:radial-gradient(500px circle at var(--sx,30%) var(--sy,20%),rgba(255,255,255,.22),transparent 45%);mix-blend-mode:overlay;pointer-events:none}
-.chip{position:absolute;display:flex;align-items:center;gap:.6rem;padding:.7rem 1rem;border-radius:16px;background:rgba(10,16,32,.72);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line-2);box-shadow:0 20px 40px -10px rgba(0,0,0,.6);white-space:nowrap;will-change:transform;z-index:3}
-.chip b{font-family:var(--display);font-size:1.35rem;font-weight:700;letter-spacing:-.03em;line-height:1;color:var(--gold-2)}
-.chip span{font-size:.8rem;color:var(--soft);line-height:1.25}
-.chip .ic{width:20px;height:20px;color:var(--cyan)}
-.chip.c1{top:4%;left:-6%}
-.chip.c2{top:34%;right:-8%}
-.chip.c3{bottom:16%;left:-10%}
-.chip.c4{bottom:0;right:4%}
+.art-card{position:absolute;inset:0;border-radius:var(--r);overflow:hidden;box-shadow:0 36px 80px -30px rgba(0,0,0,.85);will-change:transform}
+.art-card::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(212,176,99,.34)}
+.art-card img{width:100%;height:100%;object-fit:contain;display:block}
+.art-shine{position:absolute;inset:0;background:radial-gradient(500px circle at var(--sx,30%) var(--sy,20%),rgba(255,255,255,.12),transparent 45%);mix-blend-mode:overlay;pointer-events:none}
 .live{width:8px;height:8px;border-radius:50%;background:#2ee59d;box-shadow:0 0 0 0 rgba(46,229,157,.6);animation:live 2s infinite}
 @keyframes live{70%{box-shadow:0 0 0 10px rgba(46,229,157,0)}100%{box-shadow:0 0 0 0 rgba(46,229,157,0)}}
-.scroll-hint{position:absolute;left:50%;bottom:1.6rem;transform:translateX(-50%);z-index:2;display:flex;flex-direction:column;align-items:center;gap:.6rem;color:var(--soft)}
-.scroll-hint i{width:1px;height:46px;background:linear-gradient(var(--line-2),transparent);position:relative;overflow:hidden}
-.scroll-hint i::after{content:'';position:absolute;left:0;top:-40%;width:1px;height:40%;background:var(--gold);animation:drip 2s var(--ease) infinite}
-@keyframes drip{to{top:100%}}
 
 /* ================================================================
    MARQUEE
@@ -327,7 +322,7 @@ html.has-cursor .cursor-dot,html.has-cursor .cursor-ring{opacity:1}
 .proj-btn{width:58px;height:58px;border-radius:50%;border:0;background:var(--blue);color:#fff;display:grid;place-items:center;cursor:pointer;transition:transform .4s var(--ease),background .3s}
 .proj-btn:hover{transform:scale(1.08);background:var(--ink)}
 .proj-btn:disabled{opacity:.35;pointer-events:none}
-.proj-track{display:flex;gap:1.6rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem max(5vw,calc((100vw - 1240px)/2)) 2.5rem;scroll-padding-left:max(5vw,calc((100vw - 1240px)/2));scrollbar-width:none;cursor:grab;perspective:1400px}
+.proj-track{display:flex;gap:1.6rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:1rem max(5vw,calc((100vw - var(--wrap))/2)) 2.5rem;scroll-padding-left:max(5vw,calc((100vw - var(--wrap))/2));scrollbar-width:none;cursor:grab;perspective:1400px}
 .proj-track::-webkit-scrollbar{display:none}
 .proj-track.dragging{cursor:grabbing;scroll-snap-type:none}
 .proj-track.dragging *{pointer-events:none}
@@ -545,7 +540,7 @@ footer{background:var(--ink);padding:4rem 0 2rem;border-top:1px solid var(--line
 .foot-links b{font-family:var(--mono);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);font-weight:500;margin-bottom:.3rem}
 .foot-links a{color:var(--soft);text-decoration:none;font-size:.95rem;transition:color .3s}
 .foot-links a:hover{color:#fff}
-.foot-giant{font-family:var(--display);font-weight:800;font-size:clamp(5rem,21vw,19rem);letter-spacing:-.07em;line-height:.8;text-align:center;color:#141722;transition:color .6s;user-select:none;margin:1rem 0 2rem}
+.foot-giant{font-family:var(--display);font-weight:800;font-size:clamp(5rem,21vw,19rem);letter-spacing:-.025em;line-height:.8;text-align:center;color:#141722;transition:color .6s;user-select:none;margin:1rem 0 2rem}
 .foot-giant:hover{color:rgba(255,255,255,.95)}
 .foot-giant span{transition:color .6s}
 .foot-giant:hover span{color:var(--gold)}
@@ -574,15 +569,12 @@ html.js.anim [data-reveal]{opacity:0;transform:translateY(40px)}
    ================================================================ */
 @media (max-width:1100px){
   .nav-links{display:none}
+  .nav-cta{margin-left:auto}
   .burger{display:block}
   .svc-grid{grid-template-columns:repeat(2,1fr)}
   .why-grid{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:900px){
-  .hero{padding-top:6.5rem}
-  .hero .wrap{grid-template-columns:1fr}
-  .hero-art{max-width:440px;margin-top:1rem}
-  .chip.c1{left:-2%}.chip.c2{right:-2%}.chip.c3{left:-2%}
   .scan-head,.svc-head,.about-grid,.cons-grid,.contact-grid,.method-grid{grid-template-columns:1fr}
   .method-sticky{position:relative;top:0}
   .areas-pin{min-height:auto}
@@ -594,16 +586,10 @@ html.js.anim [data-reveal]{opacity:0;transform:translateY(40px)}
   .counter:nth-child(2){border-right:0}
   .counter:nth-child(-n+2){border-bottom:1px solid rgba(13,20,36,.12)}
   .diffs{grid-template-columns:1fr}
-  .scroll-hint{display:none}
 }
 @media (max-width:640px){
   .svc-grid,.why-grid,.pillars{grid-template-columns:1fr}
   .form-row{grid-template-columns:1fr}
-  .hero-stats{gap:1.2rem}
-  .chip{padding:.55rem .75rem}
-  .chip b{font-size:1.05rem}
-  .chip span{font-size:.8rem}
-  .chip.c4{display:none}
   .tcard{width:290px}
   .tquote{font-size:1.15rem}
   .order-bar{width:calc(100vw - 2rem);bottom:5.6rem;flex-direction:column;align-items:stretch}
@@ -681,19 +667,23 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
 @media (max-width:640px){.jres{grid-template-columns:1fr}}
 
 /* dos puertas + pestañas de división */
-.doors{background:var(--ink);padding:0 0 clamp(3rem,6vw,5rem);position:relative;z-index:2}
-.doors-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
-.door{position:relative;display:block;border-radius:var(--r);overflow:hidden;min-height:300px;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.1);isolation:isolate}
-.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.door::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,7,15,.94) 0%,rgba(5,7,15,.78) 48%,rgba(5,7,15,.15) 100%)}
-.door:hover img{transform:scale(1.05)}
-.door-txt{padding:clamp(1.6rem,3vw,2.4rem);max-width:62%;display:flex;flex-direction:column;gap:.7rem;height:100%;justify-content:center;min-height:300px}
+.doors{background:var(--ink);padding:0 0 clamp(2.6rem,4.5vw,4rem);position:relative;z-index:2}
+.doors-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem}
+.door{position:relative;display:block;border-radius:var(--r);overflow:hidden;color:var(--white);text-decoration:none;border:1px solid var(--line-2);isolation:isolate;background:var(--ink-2)}
+.door::after{content:'';position:absolute;inset:0;border-radius:inherit;pointer-events:none;box-shadow:inset 0 0 0 1px var(--cyan);opacity:0;transition:opacity .35s}
+.door.legal::after{box-shadow:inset 0 0 0 1px var(--gold)}
+.door:hover::after,.door:focus-visible::after{opacity:.75}
+@media (hover:hover){.doors-grid .door{transition:translate .4s var(--ease),box-shadow .4s}.doors-grid .door:hover{translate:0 -5px;box-shadow:0 26px 50px -28px rgba(0,0,0,.9)}}
+.door img{position:absolute;top:0;right:0;width:62%;height:100%;object-fit:cover;object-position:50% 40%;z-index:-2}
+.door::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,var(--ink-2) 40%,rgba(12,20,38,.5) 56%,transparent 76%)}
+
+.door-txt{padding:clamp(1.5rem,2.4vw,2.2rem);max-width:56%;display:flex;flex-direction:column;gap:.7rem;justify-content:center;min-height:276px}
 .door-txt .mono{font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--cyan)}
 .door.legal .door-txt .mono{color:var(--gold)}
-.door h2{font-family:var(--display);font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:700;letter-spacing:-.03em;line-height:1.05}
-.door h2 em{font-family:var(--serif);font-weight:400;color:var(--gold)}
-.door p{color:var(--soft);font-size:.92rem}
-.door-go{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:.95rem;margin-top:.4rem}
+.door h2{font-family:var(--display);font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:700;letter-spacing:-.03em;line-height:1.08;text-wrap:balance}
+.door h2 em{white-space:nowrap;font-family:var(--serif);font-weight:400;color:var(--gold)}
+.door p{color:var(--soft);font-size:.96rem;line-height:1.5}
+.door-go{white-space:nowrap;display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:.95rem;margin-top:.4rem}
 .door-go .ic{width:16px;height:16px;transition:transform .3s}.door:hover .door-go .ic{transform:translateX(4px)}
 .ptabs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.5rem;border-radius:calc(var(--r) + 6px);background:#fff;border:1px solid rgba(13,20,36,.08);margin-bottom:2.4rem;position:sticky;top:84px;z-index:5;box-shadow:0 20px 40px -30px rgba(13,20,36,.4)}
 .ptab{display:flex;align-items:center;gap:.9rem;text-align:left;border:0;background:transparent;padding:1rem 1.2rem;border-radius:var(--r);cursor:pointer;color:var(--ink);transition:background .3s,color .3s}
@@ -703,10 +693,10 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
 .ptab small{display:block;color:var(--muted);font-size:.8rem;margin-top:.15rem}
 .ptab[aria-selected=true]{background:var(--ink);color:#fff}
 .ptab[aria-selected=true] small{color:var(--soft)}
-.ptab[aria-selected=true] .ic{color:var(--gold)}
+.ptab[aria-selected=true] .ic,.ptab#ptL[aria-selected=true] .ic{color:var(--gold)}
 #juridico{scroll-margin-top:90px}
 .svc-head.sub{margin-bottom:2.4rem}.svc-head.sub .h2{font-size:clamp(1.7rem,2.8vw,2.6rem)}
-@media (max-width:760px){.doors-grid,.ptabs{grid-template-columns:1fr}.door-txt{max-width:100%}.door::before{background:linear-gradient(0deg,rgba(5,7,15,.95) 30%,rgba(5,7,15,.55) 100%)}.door,.door-txt{min-height:260px}.ptabs{position:static}.ptab{padding:.8rem 1rem}}
+@media (max-width:760px){.doors-grid,.ptabs{grid-template-columns:1fr}.ptabs{position:static}.ptab{padding:.8rem 1rem}}
 
 /* ================================================================
    MEJORAS DE AUDITORÍA (dic. 2026)
@@ -725,18 +715,16 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
 .cert-actions a{display:flex;align-items:center;justify-content:center}
 .foot-links a{display:inline-flex;align-items:center;min-height:32px}
 .jtip button{min-height:44px;font-size:.95rem}
-.nav-links a.here{color:#fff;background:rgba(255,255,255,.09)}
+.nav-links a.here{color:var(--white)}
 .nav-links a{white-space:nowrap}
 /* menú móvil: fuera del recorrido del teclado cuando está cerrado */
 .mobile-menu{visibility:hidden;transition:clip-path .7s var(--ease),visibility 0s .7s;overflow-y:auto}
 .mobile-menu.open{visibility:visible;transition:clip-path .7s var(--ease)}
 .mobile-menu a{min-height:44px}
 /* puertas: texto sobre fondo sólido, foto limpia a la derecha */
-.door{background:var(--ink-2)}
-.door img{left:auto;right:0;width:62%;object-position:50% 40%}
-.door.legal img{object-position:60% 45%}
-.door::before{background:linear-gradient(90deg,var(--ink-2) 38%,rgba(10,16,32,.72) 58%,rgba(10,16,32,.05) 100%)}
-.door-txt{max-width:56%}
+
+.door.legal img{object-position:60% 0}
+
 /* servicios */
 .ptabs{position:relative;top:auto}
 .svc-top{margin-bottom:1.4rem}
@@ -779,25 +767,38 @@ input[type=date]{color-scheme:dark}
 .cert-date{white-space:nowrap}
 @media (min-width:641px) and (max-width:1100px){#paneC .service-card:last-child{grid-column:1/-1}}
 #elhy-chat-fab.off,.wa-float.off{opacity:0;visibility:hidden;transform:translateY(16px)}
-/* cursor: solo la etiqueta "Arrastra" del carrusel */
-.cursor-dot,.cursor-ring:not(.is-label){display:none}
-@media (max-width:1240px) and (min-width:1101px){.nav-links a{padding:.5rem .6rem}}
+@media (max-width:1240px) and (min-width:1101px){.nav-links a{padding:.7rem .55rem;font-size:.9rem}.nav-links a::after{left:.55rem;right:.55rem}}
 @media (max-width:900px){
-  .hero h1{font-size:clamp(2.2rem,8.6vw,3.6rem)}
-  .hero-art{max-width:400px}
+  /* título a todo el ancho; debajo, texto y foto en dos columnas */
+  .hero{padding-top:6.6rem}
+  .hero .wrap{grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);column-gap:2rem;row-gap:0;align-items:start}
+  .hero-content{display:contents}
+  .hero-eyebrow{grid-column:1/-1;justify-self:start}
+  .hero h1{grid-column:1/-1;font-size:clamp(2.15rem,7.2vw,3.9rem)}
+  .hero-sub,.hero-actions{grid-column:1}
+  .hero-actions .btn{width:100%}
+  .hero-art{grid-column:2;grid-row:3/span 2;margin-bottom:1.6rem}
+  .hero-stats{grid-column:1/-1}
+  .door-txt{max-width:66%}
 }
 @media (max-width:760px){
-  .door img{width:100%;object-position:50% 30%}
-  .door-txt{max-width:100%;justify-content:flex-end}
-  .door::before{background:linear-gradient(0deg,var(--ink-2) 34%,rgba(10,16,32,.8) 58%,rgba(10,16,32,.1) 100%)}
-  .door,.door-txt{min-height:330px}
+  .door img{position:static;display:block;width:100%;height:auto;aspect-ratio:16/10;object-position:50% 0}
+  .door.legal img{object-position:50% 0}
+  .door::before{display:none}
+  .door-txt{max-width:100%;min-height:0;padding:1.3rem 1.3rem 1.5rem;gap:.5rem}
 }
 @media (max-width:640px){
   :root{--sec:3.8rem}
-  .hero{min-height:0;padding:6.2rem 0 3rem}
+  .hero{padding:6.1rem 0 1.6rem}
+  .hero .wrap{grid-template-columns:1fr}
+  .hero h1{font-size:clamp(2rem,9.1vw,3rem);margin-bottom:1rem}
+  .hero-art{grid-column:1;grid-row:auto;max-width:420px;justify-self:center;margin:1.6rem 0 0}
+  .hero-actions{margin-bottom:1.5rem;gap:.7rem}
+  .hero-stats{display:grid;grid-template-columns:auto auto auto;justify-content:space-between;padding-top:1.2rem}
+  .hero-stats>div{flex-direction:column;align-items:flex-start;gap:.35rem;padding-right:.6rem}
+  .hero-stats>div+div{padding-left:.9rem}
   .hero-eyebrow .pill{display:none}.hero-eyebrow{padding-left:.9rem}
-  .hero-actions .btn{width:100%;justify-content:center}
-  .hero-sub{margin-bottom:1.6rem}
+  .hero-sub{margin-bottom:1.4rem}
   .statement{margin:1.2rem 0 2.2rem}
   /* servicios: ficha compacta con icono al lado del título */
   .svc-head{gap:1.2rem;margin-bottom:2rem}
@@ -840,6 +841,64 @@ input[type=date]{color-scheme:dark}
   .order-bar{bottom:5rem;padding:.8rem}
   .order-btns{flex-wrap:nowrap}.order-wa-btn{font-size:.86rem;padding:.7rem .5rem;flex:1}
   .order-tags{display:none}
+}
+
+/* ================================================================
+   VENTANA DE DETALLE (servicios y proyectos)
+   ================================================================ */
+.service-card[data-svc],.proj{cursor:pointer}
+.svc-btns{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center}
+.svc-more{display:inline-flex;align-items:center;gap:.45rem;background:var(--ink);border:1px solid var(--ink);color:#fff;padding:.6rem 1rem;border-radius:999px;font:inherit;font-size:.86rem;font-weight:600;cursor:pointer;transition:background .3s,border-color .3s}
+.svc-more:hover{background:var(--blue);border-color:var(--blue)}
+.svc-more .ic{width:15px;height:15px}
+.proj-more{position:absolute;z-index:3;top:.8rem;right:.8rem;min-height:40px;display:inline-flex;align-items:center;gap:.4rem;border:0;border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:.84rem;font-weight:600;padding:.5rem .95rem;cursor:pointer;transition:background .3s,color .3s}
+.proj-more:hover{background:var(--ink);color:#fff}
+.det{position:fixed;inset:0;z-index:99990;display:none;align-items:center;justify-content:center;padding:1.5rem;background:rgba(5,7,15,.72)}
+.det.open{display:flex}
+.det-box{position:relative;display:flex;flex-direction:column;width:min(720px,100%);max-height:min(88vh,860px);background:#fff;color:var(--text);border-radius:var(--r);overflow:hidden;box-shadow:0 60px 120px -40px rgba(0,0,0,.7);animation:detIn .35s var(--ease)}
+@keyframes detIn{from{opacity:0;transform:translateY(24px)}}
+html.reduced .det-box{animation:none}
+.det-x{position:absolute;z-index:2;top:1rem;right:1rem;width:44px;height:44px;border:0;border-radius:50%;background:var(--paper);color:var(--ink);font-size:1.5rem;line-height:1;cursor:pointer}
+.det-x:hover{background:var(--ink);color:#fff}
+.det-body{overflow-y:auto;overscroll-behavior:contain;padding:2rem 2rem 1.6rem}
+.det-head{display:flex;gap:1rem;align-items:center;padding-right:3.2rem;margin-bottom:1rem}
+.det-ico{flex:none;width:54px;height:54px;border-radius:16px;display:grid;place-items:center;background:#e9effd;color:var(--blue)}
+.det-ico .ic{width:26px;height:26px}
+.det h3{font-family:var(--display);font-size:clamp(1.35rem,2.6vw,1.75rem);font-weight:700;letter-spacing:-.03em;line-height:1.12}
+.det h4{font-family:var(--display);font-size:1.08rem;font-weight:700;letter-spacing:-.02em;margin:1.6rem 0 .8rem}
+.det p{color:var(--muted);line-height:1.6}
+.det .proj-tags{margin:0 0 1rem}
+.det-list{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:.55rem 1.4rem;padding:0;margin:0}
+.det-list li{position:relative;padding-left:1.5rem;font-size:.95rem;line-height:1.5}
+.det-list li::before{content:'\2713';position:absolute;left:0;color:var(--gold-ink);font-weight:700}
+.det-cases{display:grid;gap:.55rem;border:0;padding:0;margin:0}
+.det-case{display:flex;align-items:center;gap:.9rem;min-height:60px;padding:.75rem 1rem;border:1px solid rgba(13,20,36,.16);border-radius:16px;cursor:pointer;transition:border-color .25s,background .25s}
+.det-case:hover{border-color:var(--gold-ink)}
+.det-case:has(input:checked){border-color:var(--gold-ink);background:#fbf6ea}
+.det-case:has(input:focus-visible){outline:2px solid var(--blue);outline-offset:2px}
+.det-case input{flex:none;width:20px;height:20px;accent-color:#8a5f14}
+.det-case b{display:block;font-size:1rem;line-height:1.3}
+.det-case small{display:block;color:var(--muted);font-size:.86rem;line-height:1.4;margin-top:.1rem}
+.det-err{color:#b42318;font-weight:600;font-size:.92rem;min-height:1.4em;margin:.6rem 0 .2rem}
+.det-cta{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.det-go{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:48px;padding:.75rem 1.4rem;border:1px solid var(--ink);border-radius:999px;background:var(--ink);color:#fff;font:inherit;font-size:.95rem;font-weight:600;text-decoration:none;cursor:pointer;transition:background .3s,border-color .3s,color .3s}
+.det-go:hover{background:var(--blue);border-color:var(--blue)}
+.det-go .ic{width:17px;height:17px}
+.det-go.gold{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.det-go.gold:hover{background:var(--gold-2);border-color:var(--gold-2)}
+.det-go.line{background:transparent;color:var(--text);border-color:rgba(13,20,36,.22)}
+.det-go.line:hover{border-color:var(--blue);color:var(--blue)}
+.det-go.line.added{background:var(--blue);border-color:var(--blue);color:#fff}
+.det-emp{margin-top:1.8rem;padding:1.3rem;border-radius:18px;background:var(--paper)}
+.det-emp h4{margin-top:0}
+.det-emp .det-cta,.det-foot{margin-top:1.2rem}
+@media (max-width:640px){
+  .service-card .svc-btns{grid-column:1/-1}
+  .det{padding:0;align-items:flex-end}
+  .det-box{max-height:92vh;max-height:92dvh;border-radius:24px 24px 0 0}
+  .det-body{padding:1.5rem 1.2rem 1.4rem}
+  .det-list{grid-template-columns:1fr}
+  .det-cta .det-go{width:100%}
 }
 </style>
 </head>
@@ -905,6 +964,15 @@ input[type=date]{color-scheme:dark}
 </div>
 
 <!-- CURSOR -->
+<script>
+/* Seguro: si a los 5 segundos la entrada no terminó, la portada se muestra igual. */
+setTimeout(function(){
+  var l=document.getElementById('loader'),h=document.querySelector('.hero-sub');
+  if(!l&&h&&getComputedStyle(h).opacity>.5)return;
+  if(l){l.remove();document.documentElement.classList.remove('anim');}
+  document.querySelectorAll('[data-hero],.hl-line>span,#artCard').forEach(function(e){e.style.opacity='1';e.style.transform='none';});
+},5000);
+</script>
 <div class="cursor-dot" aria-hidden="true"></div>
 <div class="cursor-ring" aria-hidden="true"><span>Ver</span></div>
 
@@ -937,14 +1005,13 @@ input[type=date]{color-scheme:dark}
   <a href="#herramientas" class="menu-link"><small>07</small>Simulador y consejos</a>
   <a href="#agenda" class="menu-link"><small>08</small>Agendar cita</a>
   <a href="#contact" class="menu-link"><small>09</small>Diagnóstico gratis</a>
-  <div class="mm-foot">Consultores +593 99 253 0995 · Jurídico +593 96 955 4601 · info@elhyai.com</div>
+  <div class="mm-foot">Consultores +593 99 253 0995 · Jurídico +593 99 813 2205 · info@elhyai.com</div>
 </div>
 
 <main id="contenido">
 <!-- ============================ HERO ============================ -->
 <section class="hero" id="home">
   <canvas id="particles" aria-hidden="true"></canvas>
-  <div class="hero-grid-floor" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-content">
       <div class="hero-eyebrow" data-hero><span class="pill">NUEVO</span> Consultoría Estratégica, IA &amp; Estudio Jurídico</div>
@@ -967,34 +1034,28 @@ input[type=date]{color-scheme:dark}
 
     <div class="hero-art" id="heroArt">
       <div class="art-halo"></div>
-      <svg class="art-ring" viewBox="0 0 400 400" aria-hidden="true"><defs><linearGradient id="rg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#62d8ff"/><stop offset=".5" stop-color="#2f6bff" stop-opacity=".1"/><stop offset="1" stop-color="#e3b75b"/></linearGradient></defs><circle cx="200" cy="200" r="196" fill="none" stroke="url(#rg1)" stroke-width="1.2" stroke-dasharray="2 10"/><circle cx="200" cy="4" r="4" fill="#62d8ff"/></svg>
-      <svg class="art-ring r2" viewBox="0 0 400 400" aria-hidden="true"><circle cx="200" cy="200" r="198" fill="none" stroke="rgba(255,255,255,.12)" stroke-width="1"/><circle cx="398" cy="200" r="3.5" fill="#e3b75b"/></svg>
       <div class="art-card" id="artCard">
-        <img src="christian-oficina.webp" alt="Christian Sánchez, consultor principal de ElhyAi, en su oficina" width="1100" height="1005" fetchpriority="high">
+        <img src="christian-portada.webp" alt="Christian Sánchez, consultor principal de ElhyAi, en su oficina" width="1254" height="1254" fetchpriority="high">
         <div class="art-shine"></div>
       </div>
-      <div class="chip c3" data-depth="2.2"><svg class="ic"><use href="#i-chart"/></svg><b>BI</b><span>&amp; Big Data<br>Analytics</span></div>
-      <div class="chip c4" data-depth="1.3"><span class="live"></span><span>Disponible para<br>nuevos proyectos</span></div>
     </div>
   </div>
-  <div class="scroll-hint mono" aria-hidden="true">Scroll<i></i></div>
 </section>
 <!-- ============================ DOS PUERTAS ============================ -->
 <section class="doors" id="doors" aria-label="¿Qué necesita?">
   <div class="wrap">
     <div class="doors-grid">
-      <a class="door" href="#services" data-pane="C" data-reveal>
+      <a class="door" href="#services" data-pane="C">
         <img src="consultor.webp" alt="" loading="lazy" width="1400" height="933">
         <div class="door-txt"><span class="mono">ElhyAi Consultores</span><h2>Quiero hacer crecer <em>mi empresa</em></h2><p>Estrategia, datos, inteligencia artificial y presencia digital.</p><span class="door-go">Ver servicios <svg class="ic"><use href="#i-arrow"/></svg></span></div>
       </a>
-      <a class="door legal" href="#especialidades" data-pane="L" data-reveal>
+      <a class="door legal" href="#especialidades" data-pane="L">
         <img src="retrato.webp" alt="" loading="lazy" width="1100" height="1100">
         <div class="door-txt"><span class="mono">ELHYAI Estudio Jurídico</span><h2>Necesito resolver un <em>problema legal</em></h2><p>Deudas, familia, trabajo, contratos, visas y más.</p><span class="door-go">Ver especialidades <svg class="ic"><use href="#i-arrow"/></svg></span></div>
       </a>
     </div>
   </div>
 </section>
-
 
 <!-- ============================ MARQUEE ============================ -->
 <div class="marquee" aria-hidden="true">
@@ -1004,25 +1065,9 @@ input[type=date]{color-scheme:dark}
   </div>
 </div>
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+<div class="det" id="det" role="dialog" aria-modal="true" aria-labelledby="detT" data-lenis-prevent>
+  <div class="det-box"><button class="det-x" id="detX" type="button" aria-label="Cerrar">×</button><div class="det-body" id="detBody" tabindex="-1"></div></div>
+</div>
 <div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-label="Certificado" data-lenis-prevent>
   <button class="cert-modal-close" id="certModalClose" aria-label="Cerrar">×</button>
   <img id="certModalImg" src="" alt="">
@@ -1090,15 +1135,15 @@ input[type=date]{color-scheme:dark}
     </div>
     <div class="svc-pane" id="paneC">
     <div class="svc-grid">
-      <div class="service-card" id="svc-0" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-wallet"/></svg></div><span class="svc-num">01</span></div><h3>Consultoría en Recuperación de Cartera</h3><p>Estrategias y procesos profesionales para mejorar la recuperación de deuda y optimizar el flujo de caja.</p><button class="service-add-btn" onclick="toggleService(0,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-1" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-dash"/></svg></div><span class="svc-num">02</span></div><h3>Analítica Empresarial &amp; Dashboards</h3><p>Diseño de tableros ejecutivos y herramientas de BI para monitoreo estratégico en tiempo real.</p><button class="service-add-btn" onclick="toggleService(1,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-2" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-chip"/></svg></div><span class="svc-num">03</span></div><h3>Implementación de IA en Procesos</h3><p>Automatización inteligente y soluciones de inteligencia artificial adaptadas a las operaciones de su empresa.</p><button class="service-add-btn" onclick="toggleService(2,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-3" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-code"/></svg></div><span class="svc-num">04</span></div><h3>Desarrollo Web Corporativo</h3><p>Diseño y desarrollo de sitios web modernos, funcionales y optimizados para generar confianza y conversiones.</p><button class="service-add-btn" onclick="toggleService(3,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-4" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-palette"/></svg></div><span class="svc-num">05</span></div><h3>Identidad Visual &amp; Branding</h3><p>Creación de identidad corporativa, diseño de marca y activos visuales profesionales alineados a su posicionamiento.</p><button class="service-add-btn" onclick="toggleService(4,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-5" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-video"/></svg></div><span class="svc-num">06</span></div><h3>Contenido Digital con IA</h3><p>Producción de videos promocionales, imágenes y contenido audiovisual generado con inteligencia artificial.</p><button class="service-add-btn" onclick="toggleService(5,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-6" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-cap"/></svg></div><span class="svc-num">07</span></div><h3>Capacitación &amp; Desarrollo Empresarial</h3><p>Programas de formación en estrategia, analítica de datos e IA para equipos directivos y de gestión.</p><button class="service-add-btn" onclick="toggleService(6,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-7" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-music"/></svg></div><span class="svc-num">08</span></div><h3>Branding Sonoro Corporativo</h3><p>Producción de música e identidad sonora personalizada para reforzar el posicionamiento de su marca.</p><button class="service-add-btn" onclick="toggleService(7,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-8" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-search"/></svg></div><span class="svc-num">09</span></div><h3>Diagnóstico Empresarial Integral</h3><p>Evaluación completa: procesos, tecnología, datos y estrategia, con hoja de ruta personalizada de mejoras.</p><button class="service-add-btn" onclick="toggleService(8,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-0" data-svc="cartera" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-wallet"/></svg></div><span class="svc-num">01</span></div><h3>Consultoría en Recuperación de Cartera</h3><p>Estrategias y procesos profesionales para mejorar la recuperación de deuda y optimizar el flujo de caja.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Elegir mi caso <svg class="ic"><use href="#i-arrow"/></svg></button></div></div>
+      <div class="service-card" id="svc-1" data-svc="analitica" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-dash"/></svg></div><span class="svc-num">02</span></div><h3>Analítica Empresarial &amp; Dashboards</h3><p>Diseño de tableros ejecutivos y herramientas de BI para monitoreo estratégico en tiempo real.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(1,this)"><span>+</span> Agregar al pedido</button></div></div>
+      <div class="service-card" id="svc-2" data-svc="ia" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-chip"/></svg></div><span class="svc-num">03</span></div><h3>Implementación de IA en Procesos</h3><p>Automatización inteligente y soluciones de inteligencia artificial adaptadas a las operaciones de su empresa.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(2,this)"><span>+</span> Agregar al pedido</button></div></div>
+      <div class="service-card" id="svc-3" data-svc="web" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-code"/></svg></div><span class="svc-num">04</span></div><h3>Desarrollo Web Corporativo</h3><p>Diseño y desarrollo de sitios web modernos, funcionales y optimizados para generar confianza y conversiones.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(3,this)"><span>+</span> Agregar al pedido</button></div></div>
+      <div class="service-card" id="svc-4" data-svc="marca" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-palette"/></svg></div><span class="svc-num">05</span></div><h3>Identidad Visual &amp; Branding</h3><p>Creación de identidad corporativa, diseño de marca y activos visuales profesionales alineados a su posicionamiento.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(4,this)"><span>+</span> Agregar al pedido</button></div></div>
+      <div class="service-card" id="svc-5" data-svc="contenido" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-video"/></svg></div><span class="svc-num">06</span></div><h3>Contenido Digital con IA</h3><p>Producción de videos promocionales, imágenes y contenido audiovisual generado con inteligencia artificial.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(5,this)"><span>+</span> Agregar al pedido</button></div></div>
+      <div class="service-card" id="svc-6" data-svc="capacitacion" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-cap"/></svg></div><span class="svc-num">07</span></div><h3>Capacitación &amp; Desarrollo Empresarial</h3><p>Programas de formación en estrategia, analítica de datos e IA para equipos directivos y de gestión.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(6,this)"><span>+</span> Agregar al pedido</button></div></div>
+      <div class="service-card" id="svc-7" data-svc="sonoro" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-music"/></svg></div><span class="svc-num">08</span></div><h3>Branding Sonoro Corporativo</h3><p>Producción de música e identidad sonora personalizada para reforzar el posicionamiento de su marca.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(7,this)"><span>+</span> Agregar al pedido</button></div></div>
+      <div class="service-card" id="svc-8" data-svc="diagnostico" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-search"/></svg></div><span class="svc-num">09</span></div><h3>Diagnóstico Empresarial Integral</h3><p>Evaluación completa: procesos, tecnología, datos y estrategia, con hoja de ruta personalizada de mejoras.</p><div class="svc-btns"><button class="svc-more" type="button" aria-haspopup="dialog">Ver detalle</button><button class="service-add-btn" onclick="toggleService(8,this)"><span>+</span> Agregar al pedido</button></div></div>
     </div>
   </div>
     <div class="svc-pane" id="especialidades" hidden>
@@ -1115,10 +1160,10 @@ input[type=date]{color-scheme:dark}
     <div class="svc-grid" id="jgrid"></div>
     <div class="jpromo">
       <div class="jpromo-txt">
-        <div class="label">A su medida</div>
+        <div class="label" style="color:var(--gold)">A su medida</div>
         <h3>¿Su caso es <em>distinto</em>?</h3>
         <p>Cuéntenos su situación y le diremos cómo podemos ayudarle.</p>
-        <a href="https://wa.me/593969554601?text=Hola%2C%20quiero%20consultar%20sobre%20mi%20caso." target="_blank" rel="noopener" class="btn btn-gold magnetic">Escríbanos <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a href="https://wa.me/593998132205?text=Hola%2C%20quiero%20consultar%20sobre%20mi%20caso." target="_blank" rel="noopener" class="btn btn-gold magnetic">Escríbanos <svg class="ic"><use href="#i-arrow"/></svg></a>
       </div>
       <video src="balanza.mp4" poster="balanza-poster.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video>
     </div>
@@ -1170,51 +1215,51 @@ input[type=date]{color-scheme:dark}
   </div>
   <div class="proj-track" id="projTrack" data-cursor="Arrastra">
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><div class="blob"></div><svg class="ic big"><use href="#i-store"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:40%"></b><b style="height:70%"></b><b style="height:55%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-store"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:40%"></b><b style="height:70%"></b><b style="height:55%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
       <div class="proj-body"><h3>ElhyAi MicroTienda</h3><div class="proj-tags"><span>SaaS</span><span>Firebase</span><span>Multiempresa</span></div><p>Sistema para tiendas de barrio y minimarkets: ventas, caja, inventario y control de fiados.</p><a class="proj-cta" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20quiero%20una%20demo%20de%20ElhyAi%20MicroTienda." target="_blank" rel="noopener">Pedir demo <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><div class="blob"></div><svg class="ic big"><use href="#i-msg"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-msg"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
       <div class="proj-body"><h3>ElhyAi Mensajería</h3><div class="proj-tags"><span>WhatsApp</span><span>Campañas</span><span>Empresas</span></div><p>Envío masivo y organizado de mensajes por WhatsApp para campañas de cobranza, ventas y avisos a clientes.</p><a class="proj-cta" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20quiero%20una%20demo%20de%20ElhyAi%20Mensajer%C3%ADa%20para%20mi%20empresa." target="_blank" rel="noopener">Pedir demo <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><div class="blob"></div><svg class="ic big"><use href="#i-chip"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:60%"></b><b style="height:80%"></b><b style="height:50%"></b><b style="height:95%"></b><b style="height:70%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-chip"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:60%"></b><b style="height:80%"></b><b style="height:50%"></b><b style="height:95%"></b><b style="height:70%"></b></div></div></div>
       <div class="proj-body"><h3>Chatbots Automatizados</h3><div class="proj-tags"><span>IA</span><span>Atención 24/7</span><span>WhatsApp y web</span></div><p>Asistentes virtuales que responden a sus clientes las 24 horas, captan datos de contacto y derivan a un asesor cuando hace falta.</p><a class="proj-cta" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20quiero%20un%20chatbot%20automatizado%20para%20mi%20empresa." target="_blank" rel="noopener">Quiero un chatbot <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><div class="blob"></div><svg class="ic big"><use href="#i-wallet"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-wallet"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
       <div class="proj-body"><h3>Recuperación de Cartera Vencida</h3><div class="proj-tags"><span>Cobranza</span><span>Estrategia</span><span>Flujo de caja</span></div><p>Estrategias, procesos y herramientas para priorizar y recuperar cartera vencida con mejores resultados.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20necesito%20ayuda%20con%20la%20recuperaci%C3%B3n%20de%20cartera%20vencida%20de%20mi%20empresa." target="_blank" rel="noopener">Quiero recuperar cartera <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><div class="blob"></div><svg class="ic big"><use href="#i-target"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:30%"></b><b style="height:55%"></b><b style="height:75%"></b><b style="height:60%"></b><b style="height:85%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-target"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:30%"></b><b style="height:55%"></b><b style="height:75%"></b><b style="height:60%"></b><b style="height:85%"></b></div></div></div>
       <div class="proj-body"><h3>Seguimiento de Cobranza</h3><div class="proj-tags"><span>Dashboards</span><span>KPIs</span><span>Tiempo real</span></div><p>App de seguimiento diario de metas por cobrador, zona y tienda para equipos de recuperación de cartera.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20me%20interesa%20una%20app%20de%20seguimiento%20de%20cobranza." target="_blank" rel="noopener">Quiero uno así <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><div class="blob"></div><svg class="ic big"><use href="#i-users"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-users"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
       <div class="proj-body"><h3>App para Equipos de Ventas</h3><div class="proj-tags"><span>Ventas en línea</span><span>Equipos</span><span>Metas</span></div><p>App para que los equipos comerciales registren clientes, pedidos y avances de metas en línea desde el celular.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20me%20interesa%20una%20app%20para%20mi%20equipo%20de%20ventas." target="_blank" rel="noopener">Quiero uno así <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><div class="blob"></div><svg class="ic big"><use href="#i-pin"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:50%"></b><b style="height:65%"></b><b style="height:40%"></b><b style="height:80%"></b><b style="height:60%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-pin"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:50%"></b><b style="height:65%"></b><b style="height:40%"></b><b style="height:80%"></b><b style="height:60%"></b></div></div></div>
       <div class="proj-body"><h3>GPS de Equipos de Campo</h3><div class="proj-tags"><span>Mapas</span><span>Geolocalización</span><span>Supervisión</span></div><p>Rastreo en mapa del personal de campo para supervisar rutas y cobertura por zona.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20me%20interesa%20un%20sistema%20GPS%20para%20mi%20equipo." target="_blank" rel="noopener">Quiero uno así <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><div class="blob"></div><svg class="ic big"><use href="#i-globe"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-globe"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
       <div class="proj-body"><h3>Milagro Conecta</h3><div class="proj-tags"><span>App local</span><span>Directorio</span><span>Cantón Milagro</span></div><p>App para el cantón Milagro que conecta a la comunidad con negocios y profesionales locales.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20quiero%20informaci%C3%B3n%20sobre%20Milagro%20Conecta." target="_blank" rel="noopener">Quiero aparecer <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><div class="blob"></div><svg class="ic big"><use href="#i-video"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-video"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
       <div class="proj-body"><h3>Videos e Imágenes Publicitarias</h3><div class="proj-tags"><span>Publicidad</span><span>IA</span><span>Redes sociales</span></div><p>Videos promocionales e imágenes publicitarias creadas con inteligencia artificial para vender más en redes.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20quiero%20cotizar%20videos%20e%20im%C3%A1genes%20publicitarias." target="_blank" rel="noopener">Cotizar contenido <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><div class="blob"></div><svg class="ic big"><use href="#i-music"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#12307e,#2f6bff)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-music"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:55%"></b><b style="height:75%"></b><b style="height:45%"></b><b style="height:90%"></b><b style="height:65%"></b></div></div></div>
       <div class="proj-body"><h3>Branding Musical</h3><div class="proj-tags"><span>Música</span><span>Jingles</span><span>Identidad sonora</span></div><p>Canciones, jingles e identidad sonora personalizada para que su marca se reconozca y se recuerde.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20quiero%20cotizar%20branding%20musical%20para%20mi%20marca." target="_blank" rel="noopener">Cotizar música <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><div class="blob"></div><svg class="ic big"><use href="#i-play"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:70%"></b><b style="height:50%"></b><b style="height:90%"></b><b style="height:65%"></b><b style="height:75%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0a1c4a,#3f7be0)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-play"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:70%"></b><b style="height:50%"></b><b style="height:90%"></b><b style="height:65%"></b><b style="height:75%"></b></div></div></div>
       <div class="proj-body"><h3>ElhyAI Academy</h3><div class="proj-tags"><span>E-learning</span><span>Cursos</span><span>Plataforma</span></div><p>Plataforma propia de cursos en línea sobre inteligencia artificial y herramientas digitales.</p><a class="proj-cta" href="https://academy.elhyai.com" target="_blank" rel="noopener">Ver en vivo <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
     <article class="proj">
-      <div class="proj-vis" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><div class="blob"></div><svg class="ic big"><use href="#i-school"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:45%"></b><b style="height:60%"></b><b style="height:50%"></b><b style="height:85%"></b><b style="height:70%"></b></div></div></div>
+      <div class="proj-vis" data-cursor="Abrir" style="--bg:linear-gradient(135deg,#0d2a66,#4fb4e8)"><button class="proj-more" type="button" aria-haspopup="dialog">Ver detalle</button><div class="blob"></div><svg class="ic big"><use href="#i-school"/></svg><div class="mock"><i></i><i></i><i></i><div class="bars"><b style="height:45%"></b><b style="height:60%"></b><b style="height:50%"></b><b style="height:85%"></b><b style="height:70%"></b></div></div></div>
       <div class="proj-body"><h3>EDUCONTROL 360</h3><div class="proj-tags"><span>En desarrollo</span><span>Educación</span><span>SaaS</span></div><p>Plataforma de gestión educativa para colegios particulares: académico, pagos y comunicación.</p><a class="proj-cta soft" href="https://wa.me/593992530995?text=Hola%20Christian%2C%20quiero%20saber%20m%C3%A1s%20de%20EDUCONTROL%20360." target="_blank" rel="noopener">Consultar por EDUCONTROL <svg class="ic"><use href="#i-ext"/></svg></a></div>
     </article>
   </div>
@@ -1443,7 +1488,7 @@ input[type=date]{color-scheme:dark}
           <div class="form-group"><label for="a-nom">Nombre</label><input id="a-nom" autocomplete="name" placeholder="Nombre y apellido" aria-describedby="e-nom"><p class="err" id="e-nom" role="alert"></p></div>
           <div class="form-group"><label for="a-area">Tema</label><select id="a-area"></select></div>
         </div>
-        <a class="btn btn-gold form-btn" id="a-send" href="https://wa.me/593969554601" target="_blank" rel="noopener">Solicitar cita por WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-gold form-btn" id="a-send" href="https://wa.me/593998132205" target="_blank" rel="noopener">Solicitar cita por WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
         <p class="jnote">Horario de lunes a viernes, 09:00 a 12:00 y 15:00 a 17:00. Le confirmamos la cita por WhatsApp.</p>
       </div>
     </div>
@@ -1451,13 +1496,6 @@ input[type=date]{color-scheme:dark}
 </section>
 
 <!-- ============================ CONTACTO ============================ -->
-
-
-
-
-
-
-
 
 <section class="contact" id="contact">
   <div class="wrap">
@@ -1468,7 +1506,7 @@ input[type=date]{color-scheme:dark}
         <p class="lead" data-reveal>Solicite <b style="color:#fff">gratis</b> su diagnóstico empresarial. Es el punto de partida de toda transformación exitosa: conversemos sobre los desafíos de su empresa y definamos juntos la hoja de ruta más adecuada.</p>
         <div data-reveal>
           <a class="cdetail" href="https://wa.me/593992530995" target="_blank" rel="noopener"><span class="ico"><svg class="ic"><use href="#i-phone"/></svg></span><div><small>WhatsApp · Consultores</small><span>+593 99 253 0995</span></div></a>
-          <a class="cdetail" href="https://wa.me/593969554601" target="_blank" rel="noopener"><span class="ico"><svg class="ic"><use href="#i-scale"/></svg></span><div><small>WhatsApp · Estudio Jurídico</small><span>+593 96 955 4601</span></div></a>
+          <a class="cdetail" href="https://wa.me/593998132205" target="_blank" rel="noopener"><span class="ico"><svg class="ic"><use href="#i-scale"/></svg></span><div><small>WhatsApp · Estudio Jurídico</small><span>+593 99 813 2205</span></div></a>
           <a class="cdetail" href="mailto:info@elhyai.com"><span class="ico"><svg class="ic"><use href="#i-mail"/></svg></span><div><small>Correo corporativo</small><span>info@elhyai.com</span></div></a>
           <div class="cdetail"><span class="ico"><svg class="ic"><use href="#i-pin"/></svg></span><div><small>Base de operaciones</small><span>Milagro, Guayas · Ecuador</span></div></div>
         </div>
@@ -1524,7 +1562,7 @@ input[type=date]{color-scheme:dark}
       </div>
       <div class="foot-links">
         <div><b>Navegación</b><a href="#about">Nosotros</a><a href="#services">Servicios</a><a href="#proyectos">Proyectos</a><a href="#certificaciones">Certificaciones</a></div>
-        <div><b>Estudio Jurídico</b><a href="#juridico">La división</a><a href="#especialidades">Especialidades</a><a href="#agenda">Agendar cita</a><a href="https://wa.me/593969554601" target="_blank" rel="noopener">WhatsApp jurídico</a></div>
+        <div><b>Estudio Jurídico</b><a href="#juridico">La división</a><a href="#especialidades">Especialidades</a><a href="#agenda">Agendar cita</a><a href="https://wa.me/593998132205" target="_blank" rel="noopener">WhatsApp jurídico</a></div>
         <div><b>Redes</b><a href="https://www.linkedin.com/in/esancheza" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@elhychristiansanchezarreag5811" target="_blank" rel="noopener">YouTube</a><a href="https://wa.me/593992530995" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:info@elhyai.com">Email</a></div>
       </div>
     </div>
@@ -1768,7 +1806,7 @@ function handleForm(){
   const first=Object.keys(errs).find(k=>errs[k]);
   if(first){document.getElementById('f-'+first).focus();return;}
   const text=legal?`Hola, me contacto desde el sitio web de ElhyAi para una *consulta con el Estudio Jurídico*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}${empresa?'\n*Empresa:* '+empresa:''}\n*Tema:* ${area.replace('Jurídico · ','')}\n\n*Mi situación:*\n${mensaje}`:`Hola Christian, me contacto desde su sitio web para solicitar Gratis un *diagnóstico empresarial*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}\n*Empresa:* ${empresa}${area?'\n*Área de interés:* '+area:''}\n\n*Descripción del desafío:*\n${mensaje}\n\nQuedo a la espera de su respuesta. ¡Gracias!`;
-  const url='https://wa.me/'+(legal?'593969554601':'593992530995')+'?text='+encodeURIComponent(text);
+  const url='https://wa.me/'+(legal?'593998132205':'593992530995')+'?text='+encodeURIComponent(text);
   // Se abre dentro del mismo clic para que el navegador no lo bloquee; los datos no se borran.
   window.open(url,'_blank');
   const ok=document.getElementById('f-ok');
@@ -1815,6 +1853,114 @@ function sendOrderToWhatsApp(){
 </script>
 
 <!-- ============================================================
+     VENTANAS DE DETALLE — servicios y proyectos
+     ============================================================ -->
+<script>
+(function(){
+  const WAC='593992530995',WAL='593998132205';
+  const SERV={
+    cartera:{n:0},
+    analitica:{n:1,inc:['Tableros ejecutivos','Indicadores (KPI) estratégicos','Analítica predictiva','Monitoreo en tiempo real']},
+    ia:{n:2,inc:['Automatización inteligente de procesos','Modelos predictivos','Chatbots para WhatsApp y web','Soluciones adaptadas a su operación']},
+    web:{n:3,inc:['Sitios web modernos y funcionales','Diseño que genera confianza','Optimización para conseguir clientes','Presencia digital de nivel corporativo']},
+    marca:{n:4,inc:['Identidad corporativa','Diseño de marca','Activos visuales profesionales','Alineación con su posicionamiento']},
+    contenido:{n:5,inc:['Videos promocionales','Imágenes publicitarias','Contenido audiovisual con IA','Piezas para redes sociales']},
+    capacitacion:{n:6,inc:['Formación en estrategia','Analítica de datos','Inteligencia artificial','Para equipos directivos y de gestión']},
+    sonoro:{n:7,inc:['Canciones para su marca','Jingles','Identidad sonora personalizada']},
+    diagnostico:{n:8,inc:['Revisión de procesos','Revisión de tecnología','Revisión de datos y estrategia','Hoja de ruta personalizada de mejoras']}
+  };
+  const CASOS=[
+    ['Me llaman y me escriben para cobrarme','Llamadas, mensajes o visitas de cobradores'],
+    ['Tengo cuotas atrasadas','De un préstamo, una tarjeta o una compra a crédito'],
+    ['Me notificaron una coactiva','El cobro viene de una entidad pública'],
+    ['Me retuvieron la cuenta o el sueldo','No puede usar su dinero o le descuentan del rol'],
+    ['Me demandaron por una deuda','Recibió una demanda o una citación judicial']
+  ];
+  const PROY={
+    'ElhyAi MicroTienda':['Ventas','Caja','Inventario','Control de fiados'],
+    'ElhyAi Mensajería':['Campañas de cobranza','Campañas de ventas','Avisos a clientes'],
+    'Chatbots Automatizados':['Responde las 24 horas','Capta datos de contacto','Deriva a un asesor cuando hace falta'],
+    'Recuperación de Cartera Vencida':['Prioriza la cartera vencida','Estrategias y procesos de cobro','Herramientas de recuperación'],
+    'Seguimiento de Cobranza':['Metas diarias por cobrador','Metas por zona','Metas por tienda'],
+    'App para Equipos de Ventas':['Registro de clientes','Registro de pedidos','Avance de metas en línea','Uso desde el celular'],
+    'GPS de Equipos de Campo':['Personal de campo en el mapa','Supervisión de rutas','Cobertura por zona'],
+    'Milagro Conecta':['Negocios locales','Profesionales locales','Hecha para el cantón Milagro'],
+    'Videos e Imágenes Publicitarias':['Videos promocionales','Imágenes publicitarias','Piezas para redes sociales'],
+    'Branding Musical':['Canciones','Jingles','Identidad sonora personalizada'],
+    'ElhyAI Academy':['Cursos en línea','Inteligencia artificial','Herramientas digitales'],
+    'EDUCONTROL 360':['Gestión académica','Pagos','Comunicación']
+  };
+  const $=i=>document.getElementById(i),esc=t=>String(t==null?'':t).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+  const ic=n=>`<svg class="ic" aria-hidden="true"><use href="#${n}"/></svg>`,wa=(n,t)=>'https://wa.me/'+n+'?text='+encodeURIComponent(t);
+  const det=$('det'),body=$('detBody');let volver=null;
+  const lista=a=>'<ul class="det-list">'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>';
+  const cab=(icono,titulo)=>`<div class="det-head"><div class="det-ico">${ic(icono)}</div><h3 id="detT">${esc(titulo)}</h3></div>`;
+  const icono=c=>c.querySelector('.ic use, .big use').getAttribute('href').slice(1);
+  const botonPedido=n=>`<button class="det-go line${selected.has(n)?' added':''}" type="button" data-add="${n}">${selected.has(n)?'<span>✓</span> Agregado':'<span>+</span> Agregar al pedido'}</button>`;
+
+  function verServicio(k){
+    const d=SERV[k],c=$('svc-'+d.n),t=c.querySelector('h3').textContent,p=c.querySelector('p').textContent;
+    let h=cab(icono(c.querySelector('.svc-icon')),t);
+    if(k==='cartera'){
+      h+=`<p>¿Le están cobrando una deuda? Marque lo que le pasa y consulte su caso.</p>
+        <h4 id="detCasos">¿Qué le está pasando?</h4>
+        <div class="det-cases" role="group" aria-labelledby="detCasos">${CASOS.map((x,i)=>`<label class="det-case"><input type="checkbox" value="${i}"><span><b>${x[0]}</b><small>${x[1]}</small></span></label>`).join('')}</div>
+        <p class="det-err" id="detErr" role="alert"></p>
+        <div class="det-cta"><button class="det-go gold" type="button" id="detCaso">Consultar mi caso ${ic('i-arrow')}</button></div>
+        <p style="font-size:.88rem;margin-top:.8rem">Le responde ELHYAI Estudio Jurídico por WhatsApp.</p>
+        <div class="det-emp"><h4>¿Es su empresa la que necesita cobrar?</h4><p>${esc(p)}</p><div class="det-cta">${botonPedido(0)}</div></div>`;
+    }else{
+      h+=`<p>${esc(p)}</p><h4>Qué incluye</h4>${lista(d.inc)}`;
+      h+=`<div class="det-cta det-foot"><a class="det-go" target="_blank" rel="noopener" href="${wa(WAC,'Hola Christian, quiero información sobre el servicio: '+t+'.')}">Consultar por WhatsApp ${ic('i-ext')}</a>${botonPedido(d.n)}</div>`;
+    }
+    abrir(h);
+  }
+  function verProyecto(c){
+    const t=c.querySelector('h3').textContent,d=PROY[t]||[],a=c.querySelector('.proj-cta');
+    let h=cab(icono(c.querySelector('.proj-vis')),t)+c.querySelector('.proj-tags').outerHTML+`<p>${esc(c.querySelector('p').textContent)}</p>`;
+    if(d.length)h+='<h4>Funciones principales</h4>'+lista(d);
+    h+=`<div class="det-cta det-foot"><a class="det-go" target="_blank" rel="noopener" href="${esc(a.href)}">${esc(a.textContent.trim())} ${ic('i-ext')}</a></div>`;
+    abrir(h);
+  }
+  function abrir(h){
+    if(!det.classList.contains('open')){volver=document.activeElement;det.classList.add('open');document.body.style.overflow='hidden';if(window.__lenis)window.__lenis.stop();}
+    body.innerHTML=h;body.scrollTop=0;$('detX').focus({preventScroll:true});
+  }
+  function cerrar(){
+    if(!det.classList.contains('open'))return;
+    det.classList.remove('open');body.innerHTML='';document.body.style.overflow='';if(window.__lenis)window.__lenis.start();
+    if(volver&&volver.focus)volver.focus({preventScroll:true});
+  }
+
+  document.querySelectorAll('.service-card[data-svc]').forEach(c=>c.addEventListener('click',e=>{if(!e.target.closest('.service-add-btn'))verServicio(c.dataset.svc);}));
+  document.querySelectorAll('.proj').forEach(c=>c.addEventListener('click',e=>{if(!e.target.closest('.proj-cta'))verProyecto(c);}));
+  $('detX').addEventListener('click',cerrar);
+  det.addEventListener('click',e=>{
+    if(e.target===det)return cerrar();
+    const b=e.target.closest('button');if(!b)return;
+    if(b.dataset.add){
+      const n=+b.dataset.add,cb=document.querySelector('#svc-'+n+' .service-add-btn');
+      toggleService(n,cb||b);const on=selected.has(n);
+      b.classList.toggle('added',on);b.innerHTML=on?'<span>✓</span> Agregado':'<span>+</span> Agregar al pedido';
+    }else if(b.id==='detCaso'){
+      const m=[...body.querySelectorAll('.det-case input:checked')].map(x=>CASOS[x.value][0]);
+      if(!m.length){$('detErr').textContent='Marque al menos una opción para consultar su caso.';return;}
+      window.open(wa(WAL,'Hola, me contacto desde el sitio web de ElhyAi. Quiero consultar mi caso:\n\n'+m.map(x=>'  • '+x).join('\n')+'\n\n¿Me pueden orientar?'),'_blank');
+    }
+  });
+  det.addEventListener('change',()=>{const e=$('detErr');if(e)e.textContent='';});
+  document.addEventListener('keydown',e=>{
+    if(!det.classList.contains('open'))return;
+    if(e.key==='Escape')return cerrar();
+    if(e.key!=='Tab')return;
+    const f=[...det.querySelectorAll('button,a[href],input')],a=document.activeElement,i=f.indexOf(a);
+    if(e.shiftKey&&i<=0){e.preventDefault();f[f.length-1].focus();}
+    else if(!e.shiftKey&&(i===f.length-1||i<0)){e.preventDefault();f[0].focus();}
+  });
+})();
+</script>
+
+<!-- ============================================================
      ASISTENTE VIRTUAL — respuestas preprogramadas
      ============================================================ -->
 <script>
@@ -1833,11 +1979,11 @@ function sendOrderToWhatsApp(){
     diagnostico:"El diagnóstico empresarial integral evalúa procesos, tecnología, datos y estrategia de su organización, entregando una hoja de ruta personalizada con las mejoras priorizadas por impacto y viabilidad.",
     capacitacion:"Desarrollamos programas de formación en estrategia, analítica de datos e Inteligencia Artificial para equipos directivos, con metodología práctica orientada a resultados.",
     chatbot:"Creamos chatbots automatizados para WhatsApp y sitios web: atienden a sus clientes las 24 horas, responden preguntas frecuentes, captan datos de contacto y derivan a un asesor cuando hace falta.",
-    juridico:"Ahora contamos con ELHYAI Estudio Jurídico: asesoría legal integral para personas, familias y empresas. Deudas y cobranzas, pensión de alimentos, visitas y custodia, divorcio, despidos, préstamos impagos, estafas, herencias, arriendos, accidentes de tránsito, abusos de bancos, visas, contratos, empresas, impuestos y marcas.\n\n📱 WhatsApp jurídico: +593 96 955 4601\nTambién puede agendar una cita en la sección Estudio Jurídico.",
-    familia:"El Estudio Jurídico le ayuda con pensión de alimentos (fijar, subir, bajar o cobrar atrasos), régimen de visitas y custodia, y divorcio de mutuo acuerdo o contencioso.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
-    deudalegal:"Si le llaman a cobrar una deuda, el Estudio Jurídico revisa si le cobran de más, frena el acoso y negocia una salida que pueda pagar. Y si usted prestó dinero y no le pagan, le ayudamos a recuperarlo.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
-    laboral:"¿Lo despidieron? Reclamamos liquidación, horas extra, décimos o afiliación que no le pagaron. Para empresas: contratos, reglamento interno y desvinculaciones correctas.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
-    visas:"Brindamos asesoría migratoria para cualquier tipo de visa: negocios, estudios, turismo o reunificación familiar, de principio a fin.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
+    juridico:"Ahora contamos con ELHYAI Estudio Jurídico: asesoría legal integral para personas, familias y empresas. Deudas y cobranzas, pensión de alimentos, visitas y custodia, divorcio, despidos, préstamos impagos, estafas, herencias, arriendos, accidentes de tránsito, abusos de bancos, visas, contratos, empresas, impuestos y marcas.\n\n📱 WhatsApp jurídico: +593 99 813 2205\nTambién puede agendar una cita en la sección Estudio Jurídico.",
+    familia:"El Estudio Jurídico le ayuda con pensión de alimentos (fijar, subir, bajar o cobrar atrasos), régimen de visitas y custodia, y divorcio de mutuo acuerdo o contencioso.\n\n📱 WhatsApp jurídico: +593 99 813 2205",
+    deudalegal:"Si le llaman a cobrar una deuda, el Estudio Jurídico revisa si le cobran de más, frena el acoso y negocia una salida que pueda pagar. Y si usted prestó dinero y no le pagan, le ayudamos a recuperarlo.\n\n📱 WhatsApp jurídico: +593 99 813 2205",
+    laboral:"¿Lo despidieron? Reclamamos liquidación, horas extra, décimos o afiliación que no le pagaron. Para empresas: contratos, reglamento interno y desvinculaciones correctas.\n\n📱 WhatsApp jurídico: +593 99 813 2205",
+    visas:"Brindamos asesoría migratoria para cualquier tipo de visa: negocios, estudios, turismo o reunificación familiar, de principio a fin.\n\n📱 WhatsApp jurídico: +593 99 813 2205",
     cita:"Puede agendar una cita presencial o virtual con el Estudio Jurídico, de lunes a viernes de 09:00 a 12:00 y de 15:00 a 17:00. Elija fecha y hora en la sección Agenda y le confirmamos por WhatsApp.",
     plus:"El Plus de asesoría legal le da un abogado de confianza siempre a mano: consultas por WhatsApp, revisión de contratos, respuesta a notificaciones y cobros, y redacción de cartas y acuerdos.",
     branding:"Creamos identidad corporativa, diseño de marca y activos visuales profesionales alineados a su posicionamiento estratégico. También desarrollamos branding sonoro e identidad audiovisual."
@@ -1911,7 +2057,7 @@ function sendOrderToWhatsApp(){
   const nav=$('#mainNav');let lastY=0;
   function onScrollNav(y){
     nav.classList.toggle('scrolled',y>40);
-    if(y>lastY+6&&y>400&&!mobileMenu.classList.contains('open'))nav.classList.add('hidden');
+    if(y>lastY+4&&y>30&&!mobileMenu.classList.contains('open'))nav.classList.add('hidden');
     else if(y<lastY-6)nav.classList.remove('hidden');
     lastY=y;
   }
@@ -1941,7 +2087,7 @@ function sendOrderToWhatsApp(){
       const lab=e.target.closest('[data-cursor]');
       if(lab){ring.classList.add('is-label');ring.classList.remove('is-link');label.textContent=lab.dataset.cursor;return;}
       ring.classList.remove('is-label');
-      ring.classList.toggle('is-link',!!e.target.closest('a,button,.cert-thumb,select,label'));
+      ring.classList.toggle('is-link',!!e.target.closest('a,button,.cert-thumb,select,label:not(.det-case)'));
     });
   }
 
@@ -1986,16 +2132,14 @@ function sendOrderToWhatsApp(){
   /* ---------- Hero: profundidad con el mouse ---------- */
   (function(){
     const art=$('#heroArt'),card=$('#artCard'),shine=$('.art-shine');if(!art||reduced)return;
-    const chips=$$('.chip',art);
     let tx=0,ty=0,cx=0,cy=0,active=false;
     const hero=$('#home');
     hero.addEventListener('mousemove',e=>{const r=art.getBoundingClientRect();tx=((e.clientX-r.left)/r.width-.5)*2;ty=((e.clientY-r.top)/r.height-.5)*2;tx=Math.max(-1.3,Math.min(1.3,tx));ty=Math.max(-1.3,Math.min(1.3,ty));if(!active){active=true;tick();}});
     hero.addEventListener('mouseleave',()=>{tx=0;ty=0;});
     function tick(){
       cx+=(tx-cx)*.08;cy+=(ty-cy)*.08;
-      card.style.transform=`rotateY(${cx*9}deg) rotateX(${-cy*9}deg) translateZ(0)`;
+      card.style.transform=`rotateY(${cx*2.5}deg) rotateX(${-cy*2.5}deg) translateZ(0)`;
       shine.style.setProperty('--sx',(50+cx*40)+'%');shine.style.setProperty('--sy',(40+cy*40)+'%');
-      chips.forEach(ch=>{const d=+ch.dataset.depth||1;ch.style.translate=`${cx*d*16}px ${cy*d*16}px`;});
       if(Math.abs(tx-cx)>.001||Math.abs(ty-cy)>.001)requestAnimationFrame(tick);else active=false;
     }
   })();
@@ -2046,9 +2190,11 @@ function sendOrderToWhatsApp(){
     tr.addEventListener('scroll',upd,{passive:true});upd();
     let down=false,sx=0,sl=0,moved=0;
     tr.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse')return;down=true;moved=0;sx=e.clientX;sl=tr.scrollLeft;});
-    window.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;moved=Math.abs(dx);if(moved>5)tr.classList.add('dragging');tr.scrollLeft=sl-dx;});
-    window.addEventListener('pointerup',()=>{if(!down)return;down=false;tr.classList.remove('dragging');});
-    tr.addEventListener('click',e=>{if(moved>5){e.preventDefault();e.stopPropagation();}},true);
+    window.addEventListener('pointermove',e=>{if(!down)return;const dx=e.clientX-sx;moved=Math.max(moved,Math.abs(dx));if(moved<=12)return;tr.classList.add('dragging');tr.scrollLeft=sl-dx;});
+    ['pointerup','pointercancel'].forEach(t=>window.addEventListener(t,()=>{if(!down)return;down=false;tr.classList.remove('dragging');}));
+    tr.addEventListener('dragstart',e=>e.preventDefault());
+    let boton=null;tr.addEventListener('pointerdown',e=>{boton=e.target.closest('.proj-cta');});
+    tr.addEventListener('click',e=>{const b=boton;boton=null;if(e.detail===0)return;if(b&&moved<=12&&!b.contains(e.target)){e.preventDefault();e.stopPropagation();b.click();return;}if(moved>12){e.preventDefault();e.stopPropagation();}},true);
   })();
 
   /* ---------- Brillo que sigue al mouse en tarjetas de servicio ---------- */
@@ -2080,12 +2226,13 @@ function sendOrderToWhatsApp(){
   let pageLoaded=document.readyState==='complete';
   window.addEventListener('load',()=>pageLoaded=true);
   const maxWait=setTimeout(()=>pageLoaded=true,1200);
-  gsap.to(prog,{v:85,duration:visto?.01:.45,ease:'power2.out',onUpdate:paint,onComplete:waitLoad});
+  if(loader)gsap.to(prog,{v:85,duration:visto?.01:.45,ease:'power2.out',onUpdate:paint,onComplete:waitLoad});
   function paint(){num.textContent=Math.round(prog.v);bar.style.transform=`scaleX(${prog.v/100})`;}
   function waitLoad(){if(pageLoaded){clearTimeout(maxWait);gsap.to(prog,{v:100,duration:visto?.01:.2,ease:'power1.inOut',onUpdate:paint,onComplete:outro});}else setTimeout(waitLoad,80);}
-  if(lenis)lenis.stop();
-  window.scrollTo(0,0);
+  if(loader){if(lenis)lenis.stop();window.scrollTo(0,0);}
   function outro(){
+    // Desde la segunda carga: se retira la cortina y la portada entra de inmediato.
+    if(visto){loader.remove();if(lenis)lenis.start();ScrollTrigger.refresh();heroIn();return;}
     gsap.timeline({onComplete:()=>{loader.remove();if(lenis)lenis.start();ScrollTrigger.refresh();}})
       .to('.ld-mid,.ld-top,.ld-bar',{y:-30,opacity:0,duration:visto?.01:.25,ease:'power2.in'})
       .to(loader,{yPercent:-100,duration:visto?.2:.6,ease:'expo.inOut'},'-=.1')
@@ -2093,23 +2240,22 @@ function sendOrderToWhatsApp(){
   }
 
   /* ---------- Entrada del hero ---------- */
-  gsap.set('.hl-line>span',{yPercent:115});
-  gsap.set('[data-hero]',{y:30,opacity:0});
-  gsap.set('#artCard',{scale:.85,opacity:0});
-  gsap.set('.chip',{scale:.6,opacity:0});
-  gsap.set('.art-ring',{opacity:0});
+  // Sin cortina (el seguro ya mostró la portada) no se oculta nada.
+  if(loader){
+    gsap.set('.hl-line>span',{yPercent:115});
+    gsap.set('[data-hero]',{y:30,opacity:0});
+    gsap.set('#artCard',{scale:.85,opacity:0});
+  }
   function heroIn(){
     gsap.timeline()
       .to('.hl-line>span',{yPercent:0,duration:1.1,stagger:.1,ease:'expo.out'})
       .to('[data-hero]',{y:0,opacity:1,duration:.9,stagger:.08,ease:'power3.out'},'-=.8')
-      .to('#artCard',{scale:1,opacity:1,duration:1.3,ease:'expo.out'},'-=1.1')
-      .to('.art-ring',{opacity:1,duration:1},'-=1')
-      .to('.chip',{scale:1,opacity:1,duration:.8,stagger:.1,ease:'back.out(1.8)'},'-=.9');
+      .to('#artCard',{scale:1,opacity:1,duration:1.3,ease:'expo.out'},'-=1.1');
   }
 
   /* ---------- Hero al hacer scroll ---------- */
-  gsap.to('.hero-content',{yPercent:-12,opacity:.2,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
-  gsap.to('#heroArt',{yPercent:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero-content',{yPercent:-4,opacity:.55,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('#heroArt',{yPercent:5,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
 
   /* ---------- Revelado general ---------- */
   // Con IntersectionObserver el contenido aparece también al saltar por un enlace del menú.
@@ -2146,7 +2292,6 @@ function sendOrderToWhatsApp(){
 
   /* ---------- Foto del consultor con parallax ---------- */
 
-
   /* ---------- Título grande de contacto ---------- */
   gsap.from('.foot-giant',{yPercent:40,opacity:0,ease:'power3.out',duration:1.2,scrollTrigger:{trigger:'footer',start:'top 85%'}});
 
@@ -2156,7 +2301,7 @@ function sendOrderToWhatsApp(){
 <script>
 /* ===== Estudio Jurídico: especialidades, pedido, agenda, simulador, consejos ===== */
 (function(){
-  const WAL='593969554601';
+  const WAL='593998132205';
   const $=id=>document.getElementById(id);
   const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
   const J={p:[
