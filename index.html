@@ -5,7 +5,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>ElhyAi Consultores — Consultoría Estratégica & Transformación Digital</title>
-<meta name="description" content="Consultoría estratégica empresarial, inteligencia artificial, Business Intelligence y Big Data Analytics. MBA EUDE Business School. +20 años de experiencia. Milagro, Ecuador.">
+<meta name="description" content="Consultoría estratégica empresarial y Estudio Jurídico para personas y empresas, inteligencia artificial, Business Intelligence y Big Data Analytics. MBA EUDE Business School. +20 años de experiencia. Milagro, Ecuador.">
 <meta property="og:title" content="ElhyAi Consultores — Decisiones más inteligentes">
 <meta property="og:description" content="Estrategia empresarial, analítica de datos e inteligencia artificial para empresas que quieren crecer.">
 <meta property="og:image" content="https://www.elhyai.com/christian-hero.webp">
@@ -408,8 +408,8 @@ html.has-cursor .cursor-dot,html.has-cursor .cursor-ring{opacity:1}
    ================================================================ */
 .consultant{padding:clamp(6rem,12vw,9rem) 0;border-radius:40px 40px 0 0;margin-top:-40px;z-index:2}
 .cons-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:clamp(2rem,5vw,5rem);align-items:center;margin-bottom:4rem}
-.cons-photo{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:4/4.4;box-shadow:0 40px 80px -40px rgba(13,20,36,.6)}
-.cons-photo img{width:100%;height:118%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.cons-photo{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:1400/933;box-shadow:0 40px 80px -40px rgba(13,20,36,.6)}
+.cons-photo img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
 .cons-badge{position:absolute;left:1.2rem;bottom:1.2rem;right:1.2rem;display:flex;align-items:center;gap:1rem;padding:1rem 1.2rem;border-radius:18px;background:rgba(5,7,15,.75);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;border:1px solid var(--line-2)}
 .cons-badge b{font-family:var(--display);font-size:2rem;font-weight:800;color:var(--gold-2);letter-spacing:-.04em;line-height:1}
 .cons-badge span{font-size:.82rem;color:var(--soft);line-height:1.35}
@@ -599,6 +599,99 @@ html.js.anim [data-reveal]{opacity:0;transform:translateY(40px)}
   .nav-cta{display:none}
 }
 html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.001s!important;animation-iteration-count:1!important;transition-duration:.001s!important}
+/* ================================================================
+   ESTUDIO JURÍDICO (división integrada)
+   ================================================================ */
+.juridico{padding:clamp(6rem,12vw,9rem) 0;background:radial-gradient(900px 600px at 10% 0%,rgba(227,183,91,.14),transparent 60%),var(--ink)}
+.jur-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(2rem,5vw,5rem);align-items:center;margin-top:3.5rem}
+.jur-photo{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:1/1;box-shadow:0 40px 80px -40px rgba(0,0,0,.8);border:1px solid var(--line)}
+.jur-photo img{width:100%;height:100%;object-fit:cover}
+.jur-photo .cons-badge b{font-size:1.8rem}
+.jur-lead{font-family:var(--display);font-size:clamp(1.2rem,1.8vw,1.5rem);line-height:1.4;letter-spacing:-.02em;font-weight:500}
+.jur-mv{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin-top:2rem;background:var(--line);border:1px solid var(--line);border-radius:22px;overflow:hidden}
+.jur-mv div{background:var(--ink-2);padding:1.5rem}
+.jur-mv .mono{color:var(--gold)}
+.jur-mv p{color:var(--soft);font-size:.92rem;line-height:1.7;margin-top:.6rem}
+.jur-vals{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.4rem}
+.jur-vals span{font-size:.78rem;font-weight:600;padding:.4rem .9rem;border-radius:999px;border:1px solid var(--line-2);color:var(--gold-2)}
+.jtabs{display:inline-flex;gap:.3rem;padding:.3rem;border-radius:999px;background:#fff;border:1px solid rgba(13,20,36,.1);margin-top:1.4rem}
+.jtabs button{border:0;background:transparent;padding:.65rem 1.3rem;border-radius:999px;font-weight:600;font-size:.88rem;color:var(--muted);cursor:pointer;transition:background .3s,color .3s}
+.jtabs button[aria-selected=true]{background:var(--ink);color:#fff}
+.jtabs.sm{margin-top:.2rem}.jtabs.sm button{padding:.55rem 1rem;font-size:.8rem}
+#jgrid .svc-icon{color:#a9771f}
+#jgrid .service-card:hover .svc-icon{background:#a9771f;color:#fff}
+#jgrid .service-card.selected{border-color:#a9771f;box-shadow:0 0 0 2px #a9771f,0 30px 60px -30px rgba(169,119,31,.45)}
+#jgrid .service-add-btn.added,.jplus-add.added{background:#a9771f;border-color:#a9771f;color:#fff}
+.jpromo{position:relative;display:grid;grid-template-columns:1fr 1fr;margin-top:1.2rem;border-radius:var(--r);overflow:hidden;background:var(--ink);color:#fff;--ph:clamp(460px,46vw,620px);height:var(--ph);grid-template-columns:1fr calc(var(--ph) * .5625)}
+.jpromo-txt{padding:clamp(2rem,4vw,3.4rem);display:flex;flex-direction:column;justify-content:center;gap:1rem;position:relative;z-index:1}
+.jpromo h3{font-family:var(--display);font-size:clamp(1.8rem,3.4vw,2.8rem);font-weight:700;letter-spacing:-.035em;line-height:1}
+.jpromo h3 em{font-family:var(--serif);font-weight:400;color:var(--gold)}
+.jpromo p{color:var(--soft)}
+.jpromo .btn{align-self:flex-start}
+.jpromo video{display:block;height:100%;width:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 18%);mask-image:linear-gradient(90deg,transparent,#000 18%)}
+.jplus{padding:clamp(6rem,12vw,9rem) 0;background:radial-gradient(900px 600px at 90% 10%,rgba(47,107,255,.18),transparent 60%),var(--ink)}
+.jplus-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2rem,5vw,5rem);align-items:start}
+.jplan{list-style:none;margin:2rem 0 1.6rem;border-top:1px solid var(--line)}
+.jplan li{padding:.9rem 0 .9rem 1.8rem;border-bottom:1px solid var(--line);position:relative;color:#fff}
+.jplan li::before{content:'✓';position:absolute;left:0;color:var(--gold)}
+.jplus .service-add-btn{color:#fff;border-color:var(--line-2)}
+.jplus .service-add-btn:hover{border-color:var(--gold);color:var(--gold)}
+.jform-t{font-family:var(--display);font-size:1.5rem;font-weight:700;letter-spacing:-.025em;margin:.8rem 0 1.4rem}
+.jslots{display:grid;grid-template-columns:repeat(auto-fill,minmax(78px,1fr));gap:.5rem}
+.jslots button{border:1px solid var(--line-2);background:rgba(255,255,255,.04);color:#fff;border-radius:12px;padding:.7rem 0;font-weight:600;cursor:pointer}
+.jslots button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.jnote{font-size:.8rem;color:var(--soft);margin-top:.9rem}
+.light .jnote{color:var(--muted)}
+.jtools{display:grid;grid-template-columns:1.1fr .9fr;gap:1.2rem;margin-top:3rem;align-items:start}
+.jsim{background:#fff;border:1px solid rgba(13,20,36,.07);border-radius:var(--r);padding:clamp(1.4rem,3vw,2.2rem)}
+.jf{margin-bottom:1rem}
+.jf label{display:block;font-size:.76rem;font-weight:600;color:var(--muted);margin-bottom:.45rem}
+.jf input{width:100%;border:1px solid rgba(13,20,36,.14);border-radius:14px;padding:.85rem 1rem;font:inherit;color:var(--text);background:var(--paper)}
+.jf input:focus{outline:none;border-color:var(--blue)}
+.jres{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(13,20,36,.08);border-radius:18px;overflow:hidden;margin-top:.6rem}
+.jres div{background:var(--paper);padding:1rem}
+.jres span{display:block;font-size:.74rem;color:var(--muted)}
+.jres b{font-family:var(--display);font-size:1.35rem;letter-spacing:-.02em}
+.jtips{display:grid;gap:1.2rem}
+.jtip{background:#fff;border:1px solid rgba(13,20,36,.07);border-radius:var(--r);padding:1.5rem}
+.jtip .mono{color:#a9771f}
+.jtip h4{font-family:var(--display);font-size:1.15rem;font-weight:700;letter-spacing:-.02em;margin:.4rem 0}
+.jtip p{color:var(--muted);font-size:.9rem}
+.jtip ul{display:none;margin:.8rem 0 0 1.1rem;color:var(--muted);font-size:.88rem}
+.jtip.open ul{display:block}
+.jtip button{margin-top:.8rem;border:0;background:none;color:var(--blue);font-weight:600;cursor:pointer;padding:0}
+.order-wa-btn.legal{background:var(--gold);color:var(--ink)}
+.order-btns{display:flex;gap:.5rem;flex-shrink:0;flex-wrap:wrap;justify-content:flex-end}
+@media (max-width:900px){.jur-grid,.jplus-grid,.jtools{grid-template-columns:1fr}.jur-mv{grid-template-columns:1fr}}
+@media (max-width:640px){.jpromo{grid-template-columns:1fr;height:auto}.jpromo video{order:-1;width:100%;max-width:380px;height:auto;margin:0 auto;-webkit-mask-image:linear-gradient(0deg,transparent,#000 15%);mask-image:linear-gradient(0deg,transparent,#000 15%)}}
+@media (max-width:640px){.jres{grid-template-columns:1fr}}
+
+/* dos puertas + pestañas de división */
+.doors{background:var(--ink);padding:0 0 clamp(3rem,6vw,5rem);position:relative;z-index:2}
+.doors-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem}
+.door{position:relative;display:block;border-radius:var(--r);overflow:hidden;min-height:300px;color:#fff;text-decoration:none;border:1px solid rgba(255,255,255,.1);isolation:isolate}
+.door img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;z-index:-2;transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.door::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(5,7,15,.94) 0%,rgba(5,7,15,.78) 48%,rgba(5,7,15,.15) 100%)}
+.door:hover img{transform:scale(1.05)}
+.door-txt{padding:clamp(1.6rem,3vw,2.4rem);max-width:62%;display:flex;flex-direction:column;gap:.7rem;height:100%;justify-content:center;min-height:300px}
+.door-txt .mono{font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--cyan)}
+.door.legal .door-txt .mono{color:var(--gold)}
+.door h3{font-family:var(--display);font-size:clamp(1.5rem,2.4vw,2.1rem);font-weight:700;letter-spacing:-.03em;line-height:1.05}
+.door h3 em{font-family:var(--serif);font-weight:400;color:var(--gold)}
+.door p{color:var(--soft);font-size:.92rem}
+.door-go{display:inline-flex;align-items:center;gap:.5rem;font-weight:600;font-size:.9rem;margin-top:.4rem}
+.door-go .ic{width:16px;height:16px;transition:transform .3s}.door:hover .door-go .ic{transform:translateX(4px)}
+.ptabs{display:grid;grid-template-columns:1fr 1fr;gap:.6rem;padding:.5rem;border-radius:calc(var(--r) + 6px);background:#fff;border:1px solid rgba(13,20,36,.08);margin-bottom:2.4rem;position:sticky;top:84px;z-index:5;box-shadow:0 20px 40px -30px rgba(13,20,36,.4)}
+.ptab{display:flex;align-items:center;gap:.9rem;text-align:left;border:0;background:transparent;padding:1rem 1.2rem;border-radius:var(--r);cursor:pointer;color:var(--ink);transition:background .3s,color .3s}
+.ptab .ic{width:26px;height:26px;flex:none;color:var(--blue)}
+.ptab#ptL .ic{color:#a9771f}
+.ptab b{display:block;font-family:var(--display);font-size:1.05rem;letter-spacing:-.02em}
+.ptab small{display:block;color:var(--muted);font-size:.78rem;margin-top:.15rem}
+.ptab[aria-selected=true]{background:var(--ink);color:#fff}
+.ptab[aria-selected=true] small{color:var(--soft)}
+.ptab[aria-selected=true] .ic{color:var(--gold)}
+.svc-head.sub{margin-bottom:2.4rem}.svc-head.sub .h2{font-size:clamp(1.8rem,3.4vw,2.8rem)}
+@media (max-width:760px){.doors-grid,.ptabs{grid-template-columns:1fr}.door-txt{max-width:100%}.door::before{background:linear-gradient(0deg,rgba(5,7,15,.95) 30%,rgba(5,7,15,.55) 100%)}.door,.door-txt{min-height:260px}.ptabs{position:static}.ptab{padding:.8rem 1rem}}
 </style>
 </head>
 <body>
@@ -637,6 +730,14 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
     <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 2c.6 5.4 4.6 9.4 10 10-5.4.6-9.4 4.6-10 10-.6-5.4-4.6-9.4-10-10 5.4-.6 9.4-4.6 10-10z" fill="currentColor" stroke="none"/></symbol>
     <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="m8.5 14-1.5 8 5-3 5 3-1.5-8"/></symbol>
     <symbol id="i-msg" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 9c0 6-8 11-8 11z"/></symbol>
+    <symbol id="i-ring" viewBox="0 0 24 24"><circle cx="12" cy="15" r="6"/><path d="m9 4 3 3 3-3M9 4h6"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v2M3 12h18"/></symbol>
+    <symbol id="i-hand" viewBox="0 0 24 24"><path d="M3 15h4l4 2h5a2 2 0 0 0 0-4h-4M7 15v5H3M14 13l4-2a2 2 0 0 1 2 3l-5 4"/><circle cx="15" cy="6" r="3"/></symbol>
+    <symbol id="i-car" viewBox="0 0 24 24"><path d="M4 16v-4l2-5h12l2 5v4zM4 16v2h3v-2M17 16v2h3v-2M4 12h16"/><circle cx="8" cy="14" r=".6"/><circle cx="16" cy="14" r=".6"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9 12 4l9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 20h18"/></symbol>
+    <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 13 21 5l-4 15-5-6-4 4v-6zM12 14l9-9"/></symbol>
+    <symbol id="i-scale" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5 7l-3 6a3 3 0 0 0 6 0zM19 7l-3 6a3 3 0 0 0 6 0z"/></symbol>
     <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 5c3-1 6-1 10 1v14c-4-2-7-2-10-1zM22 5c-3-1-6-1-10 1v14c4-2 7-2 10-1z"/></symbol>
   </defs>
 </svg>
@@ -665,11 +766,12 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
     </a>
     <ul class="nav-links">
       <li><a href="#about">Nosotros</a></li>
-      <li><a href="#services">Servicios</a></li>
+      <li><a href="#services" data-pane="C">Consultoría</a></li>
+      <li><a href="#especialidades" data-pane="L">Estudio Jurídico</a></li>
       <li><a href="#proyectos">Proyectos</a></li>
-      <li><a href="#methodology">Metodología</a></li>
-      <li><a href="#consultant">Consultor</a></li>
-      <li><a href="#certificaciones">Certificaciones</a></li>
+      <li><a href="#consultant">Equipo</a></li>
+      <li><a href="#herramientas">Herramientas</a></li>
+      <li><a href="#agenda">Citas</a></li>
     </ul>
     <a href="#contact" class="nav-cta magnetic">Diagnóstico gratis <svg class="ic"><use href="#i-arrow"/></svg></a>
     <button class="burger" id="hamburgerBtn" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
@@ -677,13 +779,15 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
 </nav>
 <div class="mobile-menu" id="mobileMenu">
   <a href="#about" class="menu-link"><small>01</small>Nosotros</a>
-  <a href="#services" class="menu-link"><small>02</small>Servicios</a>
-  <a href="#proyectos" class="menu-link"><small>03</small>Proyectos</a>
-  <a href="#methodology" class="menu-link"><small>04</small>Metodología</a>
-  <a href="#consultant" class="menu-link"><small>05</small>Consultor</a>
-  <a href="#certificaciones" class="menu-link"><small>06</small>Certificaciones</a>
-  <a href="#contact" class="menu-link"><small>07</small>Diagnóstico gratis</a>
-  <div class="mm-foot">+593 99 253 0995 · info@elhyai.com</div>
+  <a href="#services" class="menu-link" data-pane="C"><small>02</small>Consultoría</a>
+  <a href="#especialidades" class="menu-link" data-pane="L"><small>03</small>Estudio Jurídico</a>
+  <a href="#proyectos" class="menu-link"><small>04</small>Proyectos</a>
+  <a href="#methodology" class="menu-link"><small>05</small>Metodología</a>
+  <a href="#consultant" class="menu-link"><small>06</small>Equipo y certificaciones</a>
+  <a href="#herramientas" class="menu-link"><small>07</small>Simulador y consejos</a>
+  <a href="#agenda" class="menu-link"><small>08</small>Agendar cita</a>
+  <a href="#contact" class="menu-link"><small>09</small>Diagnóstico gratis</a>
+  <div class="mm-foot">Consultores +593 99 253 0995 · Jurídico +593 96 955 4601 · info@elhyai.com</div>
 </div>
 
 <main>
@@ -693,7 +797,7 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
   <div class="hero-grid-floor" aria-hidden="true"></div>
   <div class="wrap">
     <div class="hero-content">
-      <div class="hero-eyebrow" data-hero><span class="pill">NUEVO</span> Consultoría Estratégica &amp; Transformación Digital</div>
+      <div class="hero-eyebrow" data-hero><span class="pill">NUEVO</span> Consultoría Estratégica, IA &amp; Estudio Jurídico</div>
       <h1>
         <span class="hl-line"><span>Decisiones más <span class="grad">inteligentes.</span></span></span>
         <span class="hl-line"><span>Empresas más <em>competitivas.</em></span></span>
@@ -727,6 +831,22 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
   </div>
   <div class="scroll-hint mono" aria-hidden="true">Scroll<i></i></div>
 </section>
+<!-- ============================ DOS PUERTAS ============================ -->
+<section class="doors" id="doors" aria-label="¿Qué necesita?">
+  <div class="wrap">
+    <div class="doors-grid">
+      <a class="door" href="#services" data-pane="C" data-reveal>
+        <img src="consultor.webp" alt="" loading="lazy" width="1400" height="933">
+        <div class="door-txt"><span class="mono">ElhyAi Consultores</span><h3>Quiero hacer crecer <em>mi empresa</em></h3><p>Estrategia, datos, inteligencia artificial y presencia digital.</p><span class="door-go">Ver servicios <svg class="ic"><use href="#i-arrow"/></svg></span></div>
+      </a>
+      <a class="door legal" href="#especialidades" data-pane="L" data-reveal>
+        <img src="retrato.jpg" alt="" loading="lazy">
+        <div class="door-txt"><span class="mono">ELHYAI Estudio Jurídico</span><h3>Necesito resolver un <em>problema legal</em></h3><p>Deudas, familia, trabajo, contratos, visas y más.</p><span class="door-go">Ver especialidades <svg class="ic"><use href="#i-arrow"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+</section>
+
 
 <!-- ============================ MARQUEE ============================ -->
 <div class="marquee" aria-hidden="true">
@@ -736,44 +856,29 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
   </div>
 </div>
 
-<!-- ============================ SCANNER ============================ -->
-<section class="scanner" aria-labelledby="scanTitle">
-  <div class="wrap">
-    <div class="scan-head">
-      <div>
-        <div class="label" data-reveal>Competencias</div>
-        <h2 class="h2" id="scanTitle" data-reveal style="margin-top:1.2rem">Lo que aplicamos<br>en <em>cada proyecto</em></h2>
-      </div>
-      <p class="lead" data-reveal>Un mismo equipo que entiende el negocio y domina la tecnología. Así evitamos los consultores que solo hablan y los técnicos que no entienden de rentabilidad.</p>
-    </div>
-    <div class="scan-panel" data-reveal>
-      <div class="scan-top">
-        <span class="mono scan-status"><span class="live" style="background:var(--cyan)"></span> Escaneando competencias</span>
-        <span class="mono"><span id="scanCount">00</span> / <span id="scanTotal">16</span> detectadas</span>
-      </div>
-      <div class="skills" id="skills">
-        <span class="skill"><svg class="ic"><use href="#i-compass"/></svg>Estrategia empresarial</span>
-        <span class="skill"><svg class="ic"><use href="#i-chart"/></svg>Business Intelligence</span>
-        <span class="skill"><svg class="ic"><use href="#i-dash"/></svg>Dashboards ejecutivos</span>
-        <span class="skill"><svg class="ic"><use href="#i-chip"/></svg>IA generativa</span>
-        <span class="skill"><svg class="ic"><use href="#i-msg"/></svg>Prompt engineering</span>
-        <span class="skill"><svg class="ic"><use href="#i-bolt"/></svg>Automatización de procesos</span>
-        <span class="skill"><svg class="ic"><use href="#i-msg"/></svg>Chatbots automatizados</span>
-        <span class="skill"><svg class="ic"><use href="#i-growth"/></svg>Analítica predictiva</span>
-        <span class="skill"><svg class="ic"><use href="#i-wallet"/></svg>Recuperación de cartera</span>
-        <span class="skill"><svg class="ic"><use href="#i-code"/></svg>Desarrollo web</span>
-        <span class="skill"><svg class="ic"><use href="#i-dash"/></svg>Apps a medida</span>
-        <span class="skill"><svg class="ic"><use href="#i-search"/></svg>Big Data Analytics</span>
-        <span class="skill"><svg class="ic"><use href="#i-shield"/></svg>Ciberseguridad</span>
-        <span class="skill"><svg class="ic"><use href="#i-palette"/></svg>Branding</span>
-        <span class="skill"><svg class="ic"><use href="#i-video"/></svg>Contenido con IA</span>
-        <span class="skill"><svg class="ic"><use href="#i-cap"/></svg>Diseño instruccional</span>
-        <span class="skill"><svg class="ic"><use href="#i-users"/></svg>Liderazgo de equipos</span>
-      </div>
-      <div class="scan-line" id="scanLine" aria-hidden="true"></div>
-    </div>
-  </div>
-</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-label="Certificado" data-lenis-prevent>
+  <button class="cert-modal-close" id="certModalClose" aria-label="Cerrar">×</button>
+  <img id="certModalImg" src="" alt="">
+</div>
 
 <!-- ============================ NOSOTROS ============================ -->
 <section class="about light" id="about">
@@ -792,6 +897,91 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
         <div class="pillar"><svg class="ic"><use href="#i-globe"/></svg><h4>Presencia Digital</h4><p>Estrategia e infraestructura digital de nivel corporativo.</p></div>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============================ ESTUDIO JURÍDICO ============================ -->
+<section class="juridico" id="juridico">
+  <div class="wrap">
+    <div class="label" data-reveal>Nuestra división legal · ELHYAI Estudio Jurídico</div>
+    <h2 class="h2" data-reveal style="margin-top:1.2rem">Estrategia para su empresa,<br><em>respaldo legal</em> para cada decisión</h2>
+    <div class="jur-grid">
+      <div class="jur-photo" data-reveal>
+        <img src="retrato.jpg" alt="Abogado de ELHYAI Estudio Jurídico en su despacho" width="1100" height="1100" loading="lazy">
+        <div class="cons-badge"><b>⚖</b><span>ELHYAI Estudio Jurídico<br>Asesoría jurídica integral</span></div>
+      </div>
+      <div data-reveal>
+        <p class="jur-lead">ELHYAI Estudio Jurídico nace del respaldo de ElhyAi Consultores, con más de 20 años acompañando a personas, familias y empresas en sus decisiones más importantes. Hoy esa trayectoria se traduce en criterio, solidez y compromiso en cada caso.</p>
+        <div class="jur-mv">
+          <div><span class="mono">Misión</span><p>Brindar asesoría y patrocinio jurídico integral con excelencia técnica, ética y cercanía humana, con soluciones legales claras, oportunas y estratégicas que protejan sus derechos, su patrimonio y su tranquilidad.</p></div>
+          <div><span class="mono">Visión</span><p>Ser un estudio jurídico de referencia en el Ecuador por la confianza que generamos, la calidad de nuestro servicio y la innovación en la forma de ejercer el derecho.</p></div>
+        </div>
+        <div class="jur-vals"><span>Criterio</span><span>Cercanía</span><span>Reserva</span><span>Ejecución</span></div>
+        <div class="hero-ctas" style="margin-top:2rem;display:flex;gap:.8rem;flex-wrap:wrap">
+          <a href="#especialidades" class="btn btn-gold magnetic">Ver especialidades <svg class="ic"><use href="#i-arrow"/></svg></a>
+          <a href="#agenda" class="btn btn-ghost">Agendar una cita</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SERVICIOS ============================ -->
+<section class="services light" id="services">
+  <div class="wrap">
+    <div class="svc-head">
+      <div>
+        <div class="label" data-reveal>Servicios · Consultoría y Estudio Jurídico</div>
+        <h2 class="h2" data-reveal style="margin-top:1.2rem">¿Qué necesita<br><em>resolver</em> hoy?</h2>
+      </div>
+      <p class="lead" data-reveal>Elija lo que necesita, de una o de las dos divisiones, y envíe su pedido por WhatsApp. Cada pedido llega al equipo que corresponde.</p>
+    </div>
+    <div class="ptabs" role="tablist" aria-label="División" data-reveal>
+      <button role="tab" class="ptab" id="ptC" aria-selected="true" data-pane="C"><svg class="ic"><use href="#i-growth"/></svg><span><b>Hacer crecer mi empresa</b><small>ElhyAi Consultores · 9 servicios</small></span></button>
+      <button role="tab" class="ptab" id="ptL" aria-selected="false" data-pane="L"><svg class="ic"><use href="#i-scale"/></svg><span><b>Resolver un problema legal</b><small>Estudio Jurídico · 20 especialidades</small></span></button>
+    </div>
+    <div class="svc-pane" id="paneC">
+    <div class="svc-grid">
+      <div class="service-card" id="svc-0" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-wallet"/></svg></div><span class="svc-num">01</span></div><h3>Consultoría en Recuperación de Cartera</h3><p>Estrategias y procesos profesionales para mejorar la recuperación de deuda y optimizar el flujo de caja.</p><button class="service-add-btn" onclick="toggleService(0,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-1" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-dash"/></svg></div><span class="svc-num">02</span></div><h3>Analítica Empresarial &amp; Dashboards</h3><p>Diseño de tableros ejecutivos y herramientas de BI para monitoreo estratégico en tiempo real.</p><button class="service-add-btn" onclick="toggleService(1,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-2" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-chip"/></svg></div><span class="svc-num">03</span></div><h3>Implementación de IA en Procesos</h3><p>Automatización inteligente y soluciones de inteligencia artificial adaptadas a las operaciones de su empresa.</p><button class="service-add-btn" onclick="toggleService(2,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-3" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-code"/></svg></div><span class="svc-num">04</span></div><h3>Desarrollo Web Corporativo</h3><p>Diseño y desarrollo de sitios web modernos, funcionales y optimizados para generar confianza y conversiones.</p><button class="service-add-btn" onclick="toggleService(3,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-4" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-palette"/></svg></div><span class="svc-num">05</span></div><h3>Identidad Visual &amp; Branding</h3><p>Creación de identidad corporativa, diseño de marca y activos visuales profesionales alineados a su posicionamiento.</p><button class="service-add-btn" onclick="toggleService(4,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-5" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-video"/></svg></div><span class="svc-num">06</span></div><h3>Contenido Digital con IA</h3><p>Producción de videos promocionales, imágenes y contenido audiovisual generado con inteligencia artificial.</p><button class="service-add-btn" onclick="toggleService(5,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-6" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-cap"/></svg></div><span class="svc-num">07</span></div><h3>Capacitación &amp; Desarrollo Empresarial</h3><p>Programas de formación en estrategia, analítica de datos e IA para equipos directivos y de gestión.</p><button class="service-add-btn" onclick="toggleService(6,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-7" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-music"/></svg></div><span class="svc-num">08</span></div><h3>Branding Sonoro Corporativo</h3><p>Producción de música e identidad sonora personalizada para reforzar el posicionamiento de su marca.</p><button class="service-add-btn" onclick="toggleService(7,this)"><span>+</span> Agregar al pedido</button></div>
+      <div class="service-card" id="svc-8" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-search"/></svg></div><span class="svc-num">09</span></div><h3>Diagnóstico Empresarial Integral</h3><p>Evaluación completa: procesos, tecnología, datos y estrategia, con hoja de ruta personalizada de mejoras.</p><button class="service-add-btn" onclick="toggleService(8,this)"><span>+</span> Agregar al pedido</button></div>
+    </div>
+  </div>
+    <div class="svc-pane" id="especialidades" hidden>
+    <div class="svc-head sub">
+      <div>
+        <div class="label">Especialidades jurídicas</div>
+        <h2 class="h2" style="margin-top:1.2rem">¿Qué está pasando<br>en su <em>vida</em> hoy?</h2>
+      </div>
+      <div>
+        <p class="lead">Elija los temas que le preocupan y agréguelos al pedido. Le respondemos por WhatsApp con una propuesta del Estudio Jurídico.</p>
+        <div class="jtabs" role="tablist" aria-label="Tipo de cliente"><button role="tab" id="jtp" aria-selected="true">Personas</button><button role="tab" id="jte" aria-selected="false">Empresas</button></div>
+      </div>
+    </div>
+    <div class="svc-grid" id="jgrid"></div>
+    <div class="jpromo">
+      <div class="jpromo-txt">
+        <div class="label">A tu medida</div>
+        <h3>¿Su caso es <em>distinto</em>?</h3>
+        <p>Cuéntenos su situación y le diremos cómo podemos ayudarle.</p>
+        <a href="https://wa.me/593969554601?text=Hola%2C%20quiero%20consultar%20sobre%20mi%20caso." target="_blank" rel="noopener" class="btn btn-gold magnetic">Escríbanos <svg class="ic"><use href="#i-arrow"/></svg></a>
+      </div>
+      <video src="balanza.mp4" poster="balanza-poster.jpg" muted autoplay loop playsinline preload="metadata" aria-hidden="true"></video>
+    </div>
+  </div>
+  </div>
+  <div class="order-bar" id="orderBar">
+    <div class="order-bar-left">
+      <div class="order-bar-count" id="orderCount">0 servicios seleccionados</div>
+      <div class="order-tags" id="orderTags"></div>
+    </div>
+    <div class="order-btns"><button class="order-wa-btn" id="orderWaC" onclick="sendOrderToWhatsApp()">💬 Propuesta de consultoría</button><button class="order-wa-btn legal" id="orderWaL" onclick="sendLegalOrder()">⚖ Propuesta jurídica</button></div>
   </div>
 </section>
 
@@ -814,37 +1004,6 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
       <article class="area cta-card"><h3>¿Por dónde empezamos?</h3><p style="color:rgba(5,7,15,.7)">El diagnóstico inicial es gratuito y le dice exactamente dónde está perdiendo valor.</p><a href="#contact" class="btn btn-dark magnetic">Pedir diagnóstico <svg class="ic"><use href="#i-arrow"/></svg></a></article>
     </div>
     <div class="areas-progress"><i id="areasBar"></i></div>
-  </div>
-</section>
-
-<!-- ============================ SERVICIOS ============================ -->
-<section class="services light" id="services">
-  <div class="wrap">
-    <div class="svc-head">
-      <div>
-        <div class="label" data-reveal>Servicios especializados</div>
-        <h2 class="h2" data-reveal style="margin-top:1.2rem">Arme su <em>propuesta</em><br>a la medida</h2>
-      </div>
-      <p class="lead" data-reveal>Seleccione los servicios que le interesan y envíe su pedido por WhatsApp. Le respondemos con una propuesta personalizada.</p>
-    </div>
-    <div class="svc-grid">
-      <div class="service-card" id="svc-0" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-wallet"/></svg></div><span class="svc-num">01</span></div><h3>Consultoría en Recuperación de Cartera</h3><p>Estrategias y procesos profesionales para mejorar la recuperación de deuda y optimizar el flujo de caja.</p><button class="service-add-btn" onclick="toggleService(0,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-1" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-dash"/></svg></div><span class="svc-num">02</span></div><h3>Analítica Empresarial &amp; Dashboards</h3><p>Diseño de tableros ejecutivos y herramientas de BI para monitoreo estratégico en tiempo real.</p><button class="service-add-btn" onclick="toggleService(1,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-2" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-chip"/></svg></div><span class="svc-num">03</span></div><h3>Implementación de IA en Procesos</h3><p>Automatización inteligente y soluciones de inteligencia artificial adaptadas a las operaciones de su empresa.</p><button class="service-add-btn" onclick="toggleService(2,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-3" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-code"/></svg></div><span class="svc-num">04</span></div><h3>Desarrollo Web Corporativo</h3><p>Diseño y desarrollo de sitios web modernos, funcionales y optimizados para generar confianza y conversiones.</p><button class="service-add-btn" onclick="toggleService(3,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-4" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-palette"/></svg></div><span class="svc-num">05</span></div><h3>Identidad Visual &amp; Branding</h3><p>Creación de identidad corporativa, diseño de marca y activos visuales profesionales alineados a su posicionamiento.</p><button class="service-add-btn" onclick="toggleService(4,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-5" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-video"/></svg></div><span class="svc-num">06</span></div><h3>Contenido Digital con IA</h3><p>Producción de videos promocionales, imágenes y contenido audiovisual generado con inteligencia artificial.</p><button class="service-add-btn" onclick="toggleService(5,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-6" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-cap"/></svg></div><span class="svc-num">07</span></div><h3>Capacitación &amp; Desarrollo Empresarial</h3><p>Programas de formación en estrategia, analítica de datos e IA para equipos directivos y de gestión.</p><button class="service-add-btn" onclick="toggleService(6,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-7" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-music"/></svg></div><span class="svc-num">08</span></div><h3>Branding Sonoro Corporativo</h3><p>Producción de música e identidad sonora personalizada para reforzar el posicionamiento de su marca.</p><button class="service-add-btn" onclick="toggleService(7,this)"><span>+</span> Agregar al pedido</button></div>
-      <div class="service-card" id="svc-8" data-reveal><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#i-search"/></svg></div><span class="svc-num">09</span></div><h3>Diagnóstico Empresarial Integral</h3><p>Evaluación completa: procesos, tecnología, datos y estrategia, con hoja de ruta personalizada de mejoras.</p><button class="service-add-btn" onclick="toggleService(8,this)"><span>+</span> Agregar al pedido</button></div>
-    </div>
-  </div>
-  <div class="order-bar" id="orderBar">
-    <div class="order-bar-left">
-      <div class="order-bar-count" id="orderCount">0 servicios seleccionados</div>
-      <div class="order-tags" id="orderTags"></div>
-    </div>
-    <button class="order-wa-btn" onclick="sendOrderToWhatsApp()">💬 Solicitar propuesta por WhatsApp</button>
   </div>
 </section>
 
@@ -928,6 +1087,45 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
       <div class="step"><div class="step-dot">03</div><h4>Estrategia</h4><p><svg class="ic"><use href="#i-compass"/></svg>Diseño de la hoja de ruta estratégica con objetivos claros, métricas de éxito y plan de acción detallado.</p></div>
       <div class="step"><div class="step-dot">04</div><h4>Implementación</h4><p><svg class="ic"><use href="#i-bolt"/></svg>Ejecución acompañada de las soluciones: tecnología, procesos, capacitación y gestión del cambio.</p></div>
       <div class="step"><div class="step-dot">05</div><h4>Resultados</h4><p><svg class="ic"><use href="#i-growth"/></svg>Medición de impacto, ajustes de optimización y transferencia de conocimiento para la sostenibilidad interna.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ SCANNER ============================ -->
+<section class="scanner" aria-labelledby="scanTitle">
+  <div class="wrap">
+    <div class="scan-head">
+      <div>
+        <div class="label" data-reveal>Competencias</div>
+        <h2 class="h2" id="scanTitle" data-reveal style="margin-top:1.2rem">Lo que aplicamos<br>en <em>cada proyecto</em></h2>
+      </div>
+      <p class="lead" data-reveal>Un mismo equipo que entiende el negocio y domina la tecnología. Así evitamos los consultores que solo hablan y los técnicos que no entienden de rentabilidad.</p>
+    </div>
+    <div class="scan-panel" data-reveal>
+      <div class="scan-top">
+        <span class="mono scan-status"><span class="live" style="background:var(--cyan)"></span> Escaneando competencias</span>
+        <span class="mono"><span id="scanCount">00</span> / <span id="scanTotal">16</span> detectadas</span>
+      </div>
+      <div class="skills" id="skills">
+        <span class="skill"><svg class="ic"><use href="#i-compass"/></svg>Estrategia empresarial</span>
+        <span class="skill"><svg class="ic"><use href="#i-chart"/></svg>Business Intelligence</span>
+        <span class="skill"><svg class="ic"><use href="#i-dash"/></svg>Dashboards ejecutivos</span>
+        <span class="skill"><svg class="ic"><use href="#i-chip"/></svg>IA generativa</span>
+        <span class="skill"><svg class="ic"><use href="#i-msg"/></svg>Prompt engineering</span>
+        <span class="skill"><svg class="ic"><use href="#i-bolt"/></svg>Automatización de procesos</span>
+        <span class="skill"><svg class="ic"><use href="#i-msg"/></svg>Chatbots automatizados</span>
+        <span class="skill"><svg class="ic"><use href="#i-growth"/></svg>Analítica predictiva</span>
+        <span class="skill"><svg class="ic"><use href="#i-wallet"/></svg>Recuperación de cartera</span>
+        <span class="skill"><svg class="ic"><use href="#i-code"/></svg>Desarrollo web</span>
+        <span class="skill"><svg class="ic"><use href="#i-dash"/></svg>Apps a medida</span>
+        <span class="skill"><svg class="ic"><use href="#i-search"/></svg>Big Data Analytics</span>
+        <span class="skill"><svg class="ic"><use href="#i-shield"/></svg>Ciberseguridad</span>
+        <span class="skill"><svg class="ic"><use href="#i-palette"/></svg>Branding</span>
+        <span class="skill"><svg class="ic"><use href="#i-video"/></svg>Contenido con IA</span>
+        <span class="skill"><svg class="ic"><use href="#i-cap"/></svg>Diseño instruccional</span>
+        <span class="skill"><svg class="ic"><use href="#i-users"/></svg>Liderazgo de equipos</span>
+      </div>
+      <div class="scan-line" id="scanLine" aria-hidden="true"></div>
     </div>
   </div>
 </section>
@@ -1048,12 +1246,74 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
     </div>
   </div>
 </section>
-<div class="cert-modal" id="certModal" role="dialog" aria-modal="true" aria-label="Certificado" data-lenis-prevent>
-  <button class="cert-modal-close" id="certModalClose" aria-label="Cerrar">×</button>
-  <img id="certModalImg" src="" alt="">
-</div>
+
+<section class="why light" id="herramientas">
+  <div class="wrap">
+    <div class="label" data-reveal>Antes de firmar</div>
+    <h2 class="h2" data-reveal style="margin-top:1.2rem">Simulador de <em>crédito</em> y consejos legales</h2>
+    <div class="jtools">
+      <div class="jsim" data-reveal>
+        <div class="form-row">
+          <div class="jf"><label for="s-monto">Monto (USD)</label><input id="s-monto" type="number" value="10000" min="0"></div>
+          <div class="jf"><label for="s-plazo">Plazo (meses)</label><input id="s-plazo" type="number" value="36" min="1" max="360"></div>
+        </div>
+        <div class="form-row">
+          <div class="jf"><label for="s-tasa">Tasa anual (%)</label><input id="s-tasa" type="number" value="15.5" step="0.1"></div>
+          <div class="jf"><label for="s-seg">Desgravamen (% mensual)</label><input id="s-seg" type="number" value="0.05" step="0.01"></div>
+        </div>
+        <div class="jf"><label>Sistema de amortización</label><div class="jtabs sm"><button type="button" id="s-fr" aria-selected="true">Francés · cuota fija</button><button type="button" id="s-al" aria-selected="false">Alemán · capital fijo</button></div></div>
+        <div class="jres"><div><span>Primera cuota</span><b id="s-q">—</b></div><div><span>Total intereses</span><b id="s-i">—</b></div><div><span>Costo total</span><b id="s-t">—</b></div></div>
+        <p class="jnote">Cálculo referencial. Si ya le entregaron una tabla de pagos, compárela aquí y consúltenos antes de firmar.</p>
+      </div>
+      <div class="jtips" id="jtips"></div>
+    </div>
+  </div>
+</section>
+
+<section class="jplus" id="agenda">
+  <div class="wrap">
+    <div class="jplus-grid">
+      <div data-reveal>
+        <div class="label">Plus de asesoría legal</div>
+        <h2 class="h2" style="margin-top:1.2rem;font-size:clamp(2rem,4vw,3.4rem)">Un abogado de <em>confianza</em>, siempre a mano</h2>
+        <p class="lead" style="margin-top:1.2rem">Para personas, familias y negocios que prefieren consultar antes de firmar, responder o decidir.</p>
+        <ul class="jplan">
+          <li>Consultas por WhatsApp sobre lo que le preocupa</li>
+          <li>Revisión de contratos y documentos antes de firmar</li>
+          <li>Lectura y respuesta a notificaciones y cobros</li>
+          <li>Redacción de cartas, reclamos y acuerdos</li>
+          <li>Orientación legal para su familia o su empresa</li>
+        </ul>
+        <button class="service-add-btn jplus-add" type="button" data-jadd="plus"><span>+</span> Agregar al pedido</button>
+      </div>
+      <div class="contact-form" data-reveal>
+        <div class="label">Agenda en línea</div>
+        <h3 class="jform-t">Agende su cita con el Estudio Jurídico</h3>
+        <div class="form-row">
+          <div class="form-group"><label for="a-fecha">Fecha</label><input id="a-fecha" type="date"></div>
+          <div class="form-group"><label for="a-mod">Modalidad</label><select id="a-mod"><option>Presencial</option><option>Virtual</option></select></div>
+        </div>
+        <div class="form-group"><label>Hora</label><div class="jslots" id="a-slots"></div></div>
+        <div class="form-row">
+          <div class="form-group"><label for="a-nom">Nombre</label><input id="a-nom" placeholder="Nombre y apellido"></div>
+          <div class="form-group"><label for="a-area">Tema</label><select id="a-area"></select></div>
+        </div>
+        <a class="btn btn-gold form-btn" id="a-send" href="https://wa.me/593969554601" target="_blank" rel="noopener">Solicitar cita por WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <p class="jnote">Horario de lunes a viernes, 09:00 a 12:00 y 15:00 a 17:00. Le confirmamos la cita por WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
 <!-- ============================ CONTACTO ============================ -->
+
+
+
+
+
+
+
+
 <section class="contact" id="contact">
   <div class="wrap">
     <h2 class="contact-big" data-reveal>Hablemos<br>de su <em>empresa.</em></h2>
@@ -1062,7 +1322,8 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
         <div class="label" data-reveal>Primer paso</div>
         <p class="lead" data-reveal>Solicite <b style="color:#fff">gratis</b> su diagnóstico empresarial. Es el punto de partida de toda transformación exitosa: conversemos sobre los desafíos de su empresa y definamos juntos la hoja de ruta más adecuada.</p>
         <div data-reveal>
-          <a class="cdetail" href="https://wa.me/593992530995" target="_blank" rel="noopener"><span class="ico"><svg class="ic"><use href="#i-phone"/></svg></span><div><small>WhatsApp / Línea directa</small><span>+593 99 253 0995</span></div></a>
+          <a class="cdetail" href="https://wa.me/593992530995" target="_blank" rel="noopener"><span class="ico"><svg class="ic"><use href="#i-phone"/></svg></span><div><small>WhatsApp · Consultores</small><span>+593 99 253 0995</span></div></a>
+          <a class="cdetail" href="https://wa.me/593969554601" target="_blank" rel="noopener"><span class="ico"><svg class="ic"><use href="#i-scale"/></svg></span><div><small>WhatsApp · Estudio Jurídico</small><span>+593 96 955 4601</span></div></a>
           <a class="cdetail" href="mailto:info@elhyai.com"><span class="ico"><svg class="ic"><use href="#i-mail"/></svg></span><div><small>Correo corporativo</small><span>info@elhyai.com</span></div></a>
           <div class="cdetail"><span class="ico"><svg class="ic"><use href="#i-pin"/></svg></span><div><small>Base de operaciones</small><span>Milagro, Guayas · Ecuador</span></div></div>
         </div>
@@ -1087,6 +1348,15 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
             <option>Transformación Digital</option>
             <option>Desarrollo Web Profesional</option>
             <option>Diagnóstico Empresarial Integral</option>
+            <optgroup label="Estudio Jurídico">
+              <option>Jurídico · Deudas y cobranzas</option>
+              <option>Jurídico · Familia: pensión, visitas o divorcio</option>
+              <option>Jurídico · Laboral</option>
+              <option>Jurídico · Migración y visas</option>
+              <option>Jurídico · Contratos y empresas</option>
+              <option>Jurídico · Herencias, arriendos u otro tema</option>
+              <option>Jurídico · Plus de asesoría legal</option>
+            </optgroup>
           </select>
         </div>
         <div class="form-group"><label for="f-mensaje">Describa su desafío principal</label><textarea id="f-mensaje" rows="4" placeholder="¿Cuál es el principal desafío o meta que desea abordar con nuestra consultoría?"></textarea></div>
@@ -1103,10 +1373,11 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
     <div class="foot-top">
       <div>
         <a href="#home" class="brand"><img src="logo-elhyai-blanco.webp" alt="ElhyAi Consultores" class="brand-logo foot-logo" width="720" height="246" loading="lazy"></a>
-        <p>Consultoría estratégica empresarial, inteligencia artificial y transformación digital. Milagro, Ecuador.</p>
+        <p>Consultoría estratégica empresarial, inteligencia artificial, transformación digital y Estudio Jurídico. Milagro, Ecuador.</p>
       </div>
       <div class="foot-links">
         <div><b>Navegación</b><a href="#about">Nosotros</a><a href="#services">Servicios</a><a href="#proyectos">Proyectos</a><a href="#certificaciones">Certificaciones</a></div>
+        <div><b>Estudio Jurídico</b><a href="#juridico">La división</a><a href="#especialidades">Especialidades</a><a href="#agenda">Agendar cita</a><a href="https://wa.me/593969554601" target="_blank" rel="noopener">WhatsApp jurídico</a></div>
         <div><b>Redes</b><a href="https://www.linkedin.com/in/esancheza" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@elhychristiansanchezarreag5811" target="_blank" rel="noopener">YouTube</a><a href="https://wa.me/593992530995" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:info@elhyai.com">Email</a></div>
       </div>
     </div>
@@ -1211,9 +1482,9 @@ html.reduced *,html.reduced *::before,html.reduced *::after{animation-duration:.
 <!-- ============================================================
      LIBRERÍAS DE ANIMACIÓN
      ============================================================ -->
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="js/gsap.min.js"></script>
+<script src="js/ScrollTrigger.min.js"></script>
+<script src="js/lenis.min.js"></script>
 
 <!-- ============================================================
      CERTIFICACIONES — para agregar una nueva, copie un bloque { ... },
@@ -1336,16 +1607,17 @@ function handleForm(){
   const area=document.getElementById('f-area').value;
   const telefono=document.getElementById('f-telefono').value.trim();
   let valid=true;
-  [['f-nombre',nombre],['f-correo',correo],['f-empresa',empresa],['f-mensaje',mensaje]].forEach(([id,val])=>{
+  const legal=area.startsWith('Jurídico');
+  [['f-nombre',nombre],['f-correo',correo],['f-empresa',legal?'-':empresa],['f-mensaje',mensaje]].forEach(([id,val])=>{
     const el=document.getElementById(id);
     if(!val){el.style.borderColor='#ff6b6b';valid=false;}else{el.style.borderColor='';}
   });
   if(!valid)return;
-  const text=`Hola Christian, me contacto desde su sitio web para solicitar Gratis un *diagnóstico empresarial*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}\n*Empresa:* ${empresa}${area?'\n*Área de interés:* '+area:''}\n\n*Descripción del desafío:*\n${mensaje}\n\nQuedo a la espera de su respuesta. ¡Gracias!`;
+  const text=legal?`Hola, me contacto desde el sitio web de ElhyAi para una *consulta con el Estudio Jurídico*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}${empresa?'\n*Empresa:* '+empresa:''}\n*Tema:* ${area.replace('Jurídico · ','')}\n\n*Mi situación:*\n${mensaje}`:`Hola Christian, me contacto desde su sitio web para solicitar Gratis un *diagnóstico empresarial*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}\n*Empresa:* ${empresa}${area?'\n*Área de interés:* '+area:''}\n\n*Descripción del desafío:*\n${mensaje}\n\nQuedo a la espera de su respuesta. ¡Gracias!`;
   const original=btn.innerHTML;
   btn.textContent='✓ Redirigiendo a WhatsApp...';btn.style.background='#22c55e';
   setTimeout(()=>{
-    window.open('https://wa.me/593992530995?text='+encodeURIComponent(text),'_blank');
+    window.open('https://wa.me/'+(legal?'593969554601':'593992530995')+'?text='+encodeURIComponent(text),'_blank');
     btn.innerHTML=original;btn.style.background='';
     ['f-nombre','f-correo','f-telefono','f-empresa','f-mensaje'].forEach(id=>document.getElementById(id).value='');
     document.getElementById('f-area').value='';
@@ -1372,12 +1644,14 @@ function toggleService(idx,btn){
   updateOrderBar();
 }
 function updateOrderBar(){
-  const bar=document.getElementById('orderBar');const n=selected.size;
+  const bar=document.getElementById('orderBar');const sj=window.selJ||new Set();const n=selected.size+sj.size;
   if(n===0){bar.classList.remove('visible');return;}
   bar.classList.add('visible');
   document.getElementById('orderCount').textContent=n+' servicio'+(n>1?'s':'')+' seleccionado'+(n>1?'s':'');
-  document.getElementById('orderTags').innerHTML=[...selected].map(i=>`<span class="order-tag">${SERVICES[i].icon} ${SERVICES[i].name}</span>`).join('');
+  document.getElementById('orderTags').innerHTML=[...selected].map(i=>`<span class="order-tag">${SERVICES[i].icon} ${SERVICES[i].name}</span>`).join('')+[...sj].map(id=>`<span class="order-tag">⚖ ${window.LEGAL_NAME?LEGAL_NAME(id):id}</span>`).join('');
+  document.getElementById('orderWaC').hidden=!selected.size;document.getElementById('orderWaL').hidden=!sj.size;
 }
+window.updateOrderBar=updateOrderBar;
 function sendOrderToWhatsApp(){
   if(selected.size===0)return;
   const list=[...selected].map(i=>`  • ${SERVICES[i].icon} ${SERVICES[i].name}`).join('\n');
@@ -1405,10 +1679,24 @@ function sendOrderToWhatsApp(){
     diagnostico:"El diagnóstico empresarial integral evalúa procesos, tecnología, datos y estrategia de su organización, entregando una hoja de ruta personalizada con las mejoras priorizadas por impacto y viabilidad.",
     capacitacion:"Desarrollamos programas de formación en estrategia, analítica de datos e Inteligencia Artificial para equipos directivos, con metodología práctica orientada a resultados.",
     chatbot:"Creamos chatbots automatizados para WhatsApp y sitios web: atienden a sus clientes las 24 horas, responden preguntas frecuentes, captan datos de contacto y derivan a un asesor cuando hace falta.",
+    juridico:"Ahora contamos con ELHYAI Estudio Jurídico: asesoría legal integral para personas, familias y empresas. Deudas y cobranzas, pensión de alimentos, visitas y custodia, divorcio, despidos, préstamos impagos, estafas, herencias, arriendos, accidentes de tránsito, abusos de bancos, visas, contratos, empresas, impuestos y marcas.\n\n📱 WhatsApp jurídico: +593 96 955 4601\nTambién puede agendar una cita en la sección Estudio Jurídico.",
+    familia:"El Estudio Jurídico le ayuda con pensión de alimentos (fijar, subir, bajar o cobrar atrasos), régimen de visitas y custodia, y divorcio de mutuo acuerdo o contencioso.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
+    deudalegal:"Si le llaman a cobrar una deuda, el Estudio Jurídico revisa si le cobran de más, frena el acoso y negocia una salida que pueda pagar. Y si usted prestó dinero y no le pagan, le ayudamos a recuperarlo.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
+    laboral:"¿Lo despidieron? Reclamamos liquidación, horas extra, décimos o afiliación que no le pagaron. Para empresas: contratos, reglamento interno y desvinculaciones correctas.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
+    visas:"Brindamos asesoría migratoria para cualquier tipo de visa: negocios, estudios, turismo o reunificación familiar, de principio a fin.\n\n📱 WhatsApp jurídico: +593 96 955 4601",
+    cita:"Puede agendar una cita presencial o virtual con el Estudio Jurídico, de lunes a viernes de 09:00 a 12:00 y de 15:00 a 17:00. Elija fecha y hora en la sección Agenda y le confirmamos por WhatsApp.",
+    plus:"El Plus de asesoría legal le da un abogado de confianza siempre a mano: consultas por WhatsApp, revisión de contratos, respuesta a notificaciones y cobros, y redacción de cartas y acuerdos.",
     branding:"Creamos identidad corporativa, diseño de marca y activos visuales profesionales alineados a su posicionamiento estratégico. También desarrollamos branding sonoro e identidad audiovisual."
   };
   function keyword(t){
     t=t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+    if(/visa|migra|pasaporte|extranjer/.test(t))return'visas';
+    if(/pension|alimentos|divorci|visitas|custodia|tenencia|hijos/.test(t))return'familia';
+    if(/me cobran|me llaman|acoso|presto|preste|no me paga|me debe/.test(t))return'deudalegal';
+    if(/despid|liquidacion|decimo|horas extra|iess/.test(t))return'laboral';
+    if(/cita|agendar|agenda|reunion/.test(t))return'cita';
+    if(/plus|abogado de confianza/.test(t))return'plus';
+    if(/abogad|legal|juridic|demanda|juicio|herencia|arriendo|desalojo|transito|accidente|estafa|banco|tarjeta|contrato|marca|impuesto|sri|ley/.test(t))return'juridico';
     if(/chatbot|chat bot|asistente virtual|bot de whatsapp/.test(t))return'chatbot';
     if(/servicio|ofrecen|catalogo|lista|que hacen|que ofrecen/.test(t))return'servicios';
     if(/inteligencia artificial|ia |machine learning|automatizacion|bot|nlp|llm|ia$/.test(t))return'ia';
@@ -1425,7 +1713,7 @@ function sendOrderToWhatsApp(){
   }
   function addMsg(text,role){var d=document.createElement('div');d.className='elhy-msg '+role;d.textContent=text;msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;}
   function botTyping(text,delay){delay=delay||520;var d=document.createElement('div');d.className='elhy-msg bot';d.textContent='···';msgs.appendChild(d);msgs.scrollTop=msgs.scrollHeight;setTimeout(function(){d.textContent=text;msgs.scrollTop=msgs.scrollHeight;},delay);}
-  function greet(){if(greeted)return;greeted=true;botTyping("¡Hola! 👋 Soy el asistente virtual de ElhyAi Consultores. Estoy aquí para orientarle sobre nuestros servicios de consultoría estratégica, analítica de datos e inteligencia artificial.\n\n¿En qué puedo ayudarle hoy?",300);}
+  function greet(){if(greeted)return;greeted=true;botTyping("¡Hola! 👋 Soy el asistente virtual de ElhyAi Consultores. Estoy aquí para orientarle sobre consultoría estratégica, analítica de datos, inteligencia artificial y nuestro Estudio Jurídico.\n\n¿En qué puedo ayudarle hoy?",300);}
   function openChat(){win.style.display='flex';greet();setTimeout(function(){inp.focus();},350);}
   fab.addEventListener('click',function(){if(win.style.display==='flex'){win.style.display='none';}else{openChat();}});
   closeBtn.addEventListener('click',function(){win.style.display='none';});
@@ -1687,12 +1975,121 @@ function sendOrderToWhatsApp(){
   });
 
   /* ---------- Foto del consultor con parallax ---------- */
-  gsap.fromTo('#consImg',{yPercent:-8},{yPercent:0,ease:'none',scrollTrigger:{trigger:'.cons-photo',start:'top bottom',end:'bottom top',scrub:true}});
+
 
   /* ---------- Título grande de contacto ---------- */
   gsap.from('.foot-giant',{yPercent:40,opacity:0,ease:'power3.out',duration:1.2,scrollTrigger:{trigger:'footer',start:'top 85%'}});
 
   addEventListener('load',()=>ScrollTrigger.refresh());
+})();
+</script>
+<script>
+/* ===== Estudio Jurídico: especialidades, pedido, agenda, simulador, consejos ===== */
+(function(){
+  const WAL='593969554601';
+  const $=id=>document.getElementById(id);
+  const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+  const J={p:[
+    ['deuda','i-wallet','¿Le llaman a cobrar una deuda?','Frenamos el acoso de cobranzas, revisamos si le cobran de más y negociamos una salida que sí pueda pagar.'],
+    ['pension','i-users','Pensión de alimentos','Fijar, subir, bajar o cobrar pensiones atrasadas, por la vía correcta.'],
+    ['visitas','i-heart','Régimen de visitas y custodia','¿No le dejan ver a sus hijos? Regulamos visitas y cuidado para que el vínculo no se rompa.'],
+    ['divorcio','i-ring','Divorcio sin complicaciones','De mutuo acuerdo o contencioso, con acuerdos claros sobre bienes e hijos.'],
+    ['laboral','i-brief','¿Lo despidieron? Cobre lo justo','Liquidación, horas extra, décimos o afiliación que no le pagaron.'],
+    ['prestamo','i-hand','¿Prestó dinero y no le pagan?','Pagarés, letras de cambio, cheques o acuerdos: recuperamos su dinero, negociando o en juicio.'],
+    ['estafa','i-shield','¿Lo estafaron o le vendieron mal?','Productos defectuosos, servicios incumplidos o engaños: reclamamos sus derechos como consumidor.'],
+    ['herencia','i-book','Herencias y posesión efectiva','Testamentos, posesión efectiva y partición, sin peleas familiares eternas.'],
+    ['arriendo','i-store','Arriendos y desalojos','Le asesoramos como dueño o como inquilino.'],
+    ['transito','i-car','Accidentes de tránsito','Choques, multas e indemnizaciones: le defendemos y buscamos que le reparen el daño.'],
+    ['banco','i-bank','Abusos de bancos y tarjetas','Cobros que no reconoce, seguros que no pidió o intereses inflados.'],
+    ['visas','i-plane','Asesoría migratoria y visas','Cualquier tipo de visa: negocios, estudios, turismo o reunificación familiar.']
+  ],e:[
+    ['contratos','i-book','Contratos que le protegen','Redacción y revisión de contratos comerciales y de servicios.'],
+    ['societario','i-store','Cree o formalice su empresa','Constitución de compañías, reformas, juntas y acuerdos entre socios.'],
+    ['cobro','i-wallet','Recupere lo que le deben','Cobro extrajudicial y judicial de facturas y créditos vencidos.'],
+    ['tributario','i-chart','Impuestos sin sustos','Cumplimiento, planificación y defensa ante el SRI.'],
+    ['laboralemp','i-users','Laboral sin conflictos','Contratos, reglamento interno y desvinculaciones correctas.'],
+    ['datos','i-shield','Protección de datos personales','Políticas, contratos y procesos según la ley de datos.'],
+    ['marca','i-award','Registre y proteja su marca','Registro y defensa de marcas y derechos de autor.'],
+    ['litigio','i-scale','Conflictos comerciales','Negociación, mediación, arbitraje o juicio con clientes, proveedores o socios.']
+  ]};
+  const ALLJ=[...J.p,...J.e];
+  const nameJ=id=>id==='plus'?'Plus de asesoría legal continua':(ALLJ.find(x=>x[0]===id)||[,,id])[2];
+  window.LEGAL_NAME=nameJ;
+  window.selJ=window.selJ||new Set();
+  let tab='p';
+  function draw(){
+    $('jgrid').innerHTML=J[tab].map((x,k)=>`<div class="service-card${selJ.has(x[0])?' selected':''}"><div class="svc-top"><div class="svc-icon"><svg class="ic"><use href="#${x[1]}"/></svg></div><span class="svc-num">${String(k+1).padStart(2,'0')}</span></div><h3>${esc(x[2])}</h3><p>${esc(x[3])}</p><button class="service-add-btn${selJ.has(x[0])?' added':''}" type="button" data-jadd="${x[0]}">${selJ.has(x[0])?'<span>✓</span> Agregado':'<span>+</span> Agregar al pedido'}</button></div>`).join('');
+  }
+  draw();
+  [['jtp','p'],['jte','e']].forEach(([id,k])=>$(id).addEventListener('click',()=>{tab=k;$('jtp').setAttribute('aria-selected',k==='p');$('jte').setAttribute('aria-selected',k==='e');draw();}));
+  document.addEventListener('click',e=>{
+    const b=e.target.closest('[data-jadd]');if(!b)return;
+    const id=b.dataset.jadd;
+    if(selJ.has(id))selJ.delete(id);else selJ.add(id);
+    draw();
+    const pb=document.querySelector('.jplus-add');if(pb){const on=selJ.has('plus');pb.classList.toggle('added',on);pb.innerHTML=on?'<span>✓</span> Agregado':'<span>+</span> Agregar al pedido';}
+    window.updateOrderBar&&window.updateOrderBar();
+  });
+  window.sendLegalOrder=function(){
+    if(!selJ.size)return;
+    const list=[...selJ].map(id=>'  • '+nameJ(id)).join('\n');
+    window.open('https://wa.me/'+WAL+'?text='+encodeURIComponent('Hola, me contacto desde el sitio web de ElhyAi. Me interesan estos servicios del Estudio Jurídico:\n\n'+list+'\n\n¿Me pueden enviar una propuesta?'),'_blank');
+  };
+  /* agenda */
+  const pad=n=>String(n).padStart(2,'0'),ymd=d=>`${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+  const nx=new Date();nx.setDate(nx.getDate()+1);while([0,6].includes(nx.getDay()))nx.setDate(nx.getDate()+1);
+  $('a-fecha').min=ymd(new Date());$('a-fecha').value=ymd(nx);
+  const H=['09:00','10:00','11:00','12:00','15:00','16:00','17:00'];let hora='10:00';
+  $('a-slots').innerHTML=H.map(h=>`<button type="button" data-h="${h}" aria-pressed="${h===hora}">${h}</button>`).join('');
+  $('a-area').innerHTML=`<optgroup label="Personas">${J.p.map(x=>`<option value="${x[0]}">${esc(x[2])}</option>`).join('')}</optgroup><optgroup label="Empresas">${J.e.map(x=>`<option value="${x[0]}">${esc(x[2])}</option>`).join('')}</optgroup><option value="plus">Plus de asesoría legal</option><option value="otro">Otro asunto</option>`;
+  function ag(){
+    const v=$('a-fecha').value;let f='—';if(v){const[y,m,d]=v.split('-').map(Number);f=new Date(y,m-1,d).toLocaleDateString('es-EC',{weekday:'long',day:'numeric',month:'long'});}
+    const a=$('a-area').value==='otro'?'Otro asunto':nameJ($('a-area').value);
+    $('a-send').href='https://wa.me/'+WAL+'?text='+encodeURIComponent(`Hola, quisiera agendar una cita con ELHYAI Estudio Jurídico.\nNombre: ${$('a-nom').value.trim()||'—'}\nFecha: ${f}\nHora: ${hora}\nModalidad: ${$('a-mod').value}\nTema: ${a}`);
+  }
+  $('a-slots').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hora=b.dataset.h;[...$('a-slots').children].forEach(x=>x.setAttribute('aria-pressed',x===b));ag();});
+  ['a-fecha','a-mod','a-nom','a-area'].forEach(id=>{$(id).addEventListener('input',ag);$(id).addEventListener('change',ag);});
+  ag();
+  /* simulador */
+  let sys='fr';
+  const money=n=>'$'+n.toLocaleString('es-EC',{minimumFractionDigits:2,maximumFractionDigits:2});
+  function sim(){
+    const P=Math.max(0,+$('s-monto').value||0),n=Math.max(1,Math.min(360,Math.round(+$('s-plazo').value||1))),i=(+$('s-tasa').value||0)/1200,sg=(+$('s-seg').value||0)/100;
+    let saldo=P,ti=0,ts=0,q1=0;
+    const cf=i?P*i/(1-Math.pow(1+i,-n)):P/n;
+    for(let k=1;k<=n;k++){const int=saldo*i,ins=saldo*sg;const cap=sys==='fr'?cf-int:P/n;const q=cap+int+ins;if(k===1)q1=q;ti+=int;ts+=ins;saldo-=cap;}
+    $('s-q').textContent=money(q1);$('s-i').textContent=money(ti);$('s-t').textContent=money(P+ti+ts);
+  }
+  ['s-monto','s-plazo','s-tasa','s-seg'].forEach(id=>$(id).addEventListener('input',sim));
+  [['s-fr','fr'],['s-al','al']].forEach(([id,k])=>$(id).addEventListener('click',()=>{sys=k;$('s-fr').setAttribute('aria-selected',k==='fr');$('s-al').setAttribute('aria-selected',k==='al');sim();}));
+  sim();
+  /* consejos */
+  const T=[
+    ['Deudas','Me llaman por una deuda: qué hacer','Antes de pagar o firmar un acuerdo, revise esto.',['Pida por escrito el detalle: capital, intereses, mora y gastos.','Confirme quién le cobra y si tiene autorización del acreedor.','No firme reconocimientos ni pagarés nuevos sin revisarlos.','Guarde mensajes y registre llamadas, sobre todo si hay acoso.']],
+    ['Familia','Pensión de alimentos: documentos que le pedirán','Tener todo listo acelera el trámite.',['Cédula de quien demanda y datos de la persona demandada.','Partida de nacimiento de los hijos.','Pruebas de ingresos de quien debe pagar, si las tiene.','Gastos de los hijos: educación, salud, vivienda y alimentación.']],
+    ['Contratos','Antes de firmar un crédito o contrato','Cinco preguntas que le ahorran problemas.',['¿Cuál es el costo total, no solo la cuota?','¿Qué pasa si pago antes o me atraso?','¿Qué seguros y gastos se suman?','¿Qué garantías estoy entregando?','¿Me queda una copia firmada de todo?']]
+  ];
+  $('jtips').innerHTML=T.map(t=>`<article class="jtip"><span class="mono">${t[0]}</span><h4>${esc(t[1])}</h4><p>${esc(t[2])}</p><ul>${t[3].map(x=>`<li>${esc(x)}</li>`).join('')}</ul><button type="button" aria-expanded="false">Leer consejo →</button></article>`).join('');
+  $('jtips').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const o=b.closest('.jtip').classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'Cerrar':'Leer consejo →';});
+})();
+</script>
+
+<script>
+(function(){
+  function setPane(k){
+    var L=k==='L';
+    document.getElementById('paneC').hidden=L;
+    document.getElementById('especialidades').hidden=!L;
+    document.getElementById('ptC').setAttribute('aria-selected',!L);
+    document.getElementById('ptL').setAttribute('aria-selected',L);
+    if(window.ScrollTrigger)requestAnimationFrame(function(){ScrollTrigger.refresh()});
+  }
+  window.setPane=setPane;
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('[data-pane],a[href="#especialidades"],a[href="#services"]'); if(!a)return;
+    setPane(a.getAttribute('data-pane')||(a.getAttribute('href')==='#especialidades'?'L':'C'));
+  },true);
+  if(location.hash==='#especialidades')setPane('L');
 })();
 </script>
 </body>
