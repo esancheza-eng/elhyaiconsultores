@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="portada-video.webp">
+<link rel="preload" as="image" href="portada-balanza.webp">
 
 <style>
 /* ================================================================
@@ -910,9 +910,9 @@ html.reduced .det-box{animation:none}
 .hero .wrap{position:static}
 .hero-content,.hero-content>*{position:relative;z-index:2}
 .hero-art{position:absolute;z-index:1;top:64px;bottom:0;right:max(0px,calc(50vw - 760px));width:min(47vw,720px);max-width:none;aspect-ratio:auto;margin:0;overflow:hidden;perspective:none;
-  --izq:linear-gradient(90deg,transparent 0,rgba(0,0,0,.18) 12%,rgba(0,0,0,.7) 28%,#000 42%);--ver:linear-gradient(180deg,transparent 0,#000 9%,#000 76%,transparent 99%);
+  --izq:linear-gradient(90deg,transparent 0,rgba(0,0,0,.3) 9%,rgba(0,0,0,.85) 19%,#000 28%);--ver:linear-gradient(180deg,transparent 0,#000 9%,#000 76%,transparent 99%);
   -webkit-mask-image:var(--izq),var(--ver);mask-image:var(--izq),var(--ver);-webkit-mask-composite:source-in;mask-composite:intersect}
-@media (min-width:1521px){.hero-art{--izq:linear-gradient(90deg,transparent 0,rgba(0,0,0,.18) 12%,rgba(0,0,0,.7) 28%,#000 42%,#000 80%,transparent 100%)}}
+@media (min-width:1521px){.hero-art{--izq:linear-gradient(90deg,transparent 0,rgba(0,0,0,.3) 9%,rgba(0,0,0,.85) 19%,#000 28%,#000 80%,transparent 100%)}}
 @media (max-width:900px) and (min-width:641px){
   .hero .wrap{position:relative;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
   .hero-art{position:relative;inset:auto;grid-column:2;grid-row:3/span 2;justify-self:start;width:calc(100% + 38px);height:100%;min-height:400px;--izq:linear-gradient(90deg,transparent 0,#000 26%);--ver:linear-gradient(180deg,transparent 0,#000 10%,#000 76%,transparent 100%)}
@@ -1056,7 +1056,7 @@ setTimeout(function(){
     <div class="hero-art" id="heroArt">
       <div class="art-halo"></div>
       <div class="art-card" id="artCard">
-        <video id="heroVideo" src="portada-video.mp4" poster="portada-video.webp" width="864" height="1024" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+        <video id="heroVideo" src="portada-balanza.mp4" poster="portada-balanza.webp" width="736" height="864" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
         <div class="art-shine"></div>
       </div>
     </div>
