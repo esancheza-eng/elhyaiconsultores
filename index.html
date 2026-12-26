@@ -4,7 +4,7 @@
 <meta name='impact-site-verification' value='2dbb8dd8-fe38-4de2-807b-a59c94895204'>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ElhyAi | Consultoría empresarial, IA y Estudio Jurídico en Ecuador</title>
+<title>ElhyAi | Consultoría, IA y Estudio Jurídico en Ecuador</title>
 <link rel="canonical" href="https://www.elhyai.com/">
 <meta name="description" content="Consultoría empresarial, inteligencia artificial, análisis de datos y Estudio Jurídico en Milagro, Ecuador. Solicite su diagnóstico gratis por WhatsApp.">
 <meta property="og:title" content="ElhyAi Consultores — Decisiones más inteligentes">
@@ -19,21 +19,15 @@
 <meta property="og:image:alt" content="Christian Sánchez en la oficina de ElhyAi Consultores">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"ElhyAi Consultores","url":"https://www.elhyai.com/","image":"https://www.elhyai.com/compartir.jpg","logo":"https://www.elhyai.com/logo-elhyai-blanco.webp","email":"info@elhyai.com","telephone":"+593992530995","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"},"areaServed":"EC","founder":{"@type":"Person","name":"Christian Sánchez"},"department":{"@type":"LegalService","name":"ELHYAI Estudio Jurídico","telephone":"+593998132205","url":"https://www.elhyai.com/#juridico","image":"https://www.elhyai.com/retrato.jpg","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"}},"sameAs":["https://www.linkedin.com/in/esancheza","https://www.youtube.com/@elhychristiansanchezarreag5811"]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"ElhyAi Consultores","url":"https://www.elhyai.com/","image":"https://www.elhyai.com/compartir.jpg","logo":"https://www.elhyai.com/logo-elhyai-blanco.webp","email":"info@elhyai.com","telephone":"+593992530995","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"},"areaServed":"EC","founder":{"@type":"Person","name":"Christian Sánchez"},"department":{"@type":"LegalService","name":"ELHYAI Estudio Jurídico","telephone":"+593998132205","url":"https://www.elhyai.com/#juridico","image":"https://www.elhyai.com/retrato.jpg","address":{"@type":"PostalAddress","addressLocality":"Milagro","addressRegion":"Guayas","addressCountry":"EC"}},"sameAs":["https://www.linkedin.com/in/elhyai","https://www.facebook.com/profile.php?id=61588681547771","https://www.youtube.com/@elhychristiansanchezarreag5811"]}
 </script>
 <meta name="theme-color" content="#070b16">
 
 <link rel="icon" type="image/png" sizes="64x64" href="favicon-64.png">
 <link rel="apple-touch-icon" href="favicon-elhyai.png">
 
-<!-- Google Analytics -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-7J1Q2ZTYS3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-7J1Q2ZTYS3');
-</script>
+<!-- Cookies: Google Analytics se carga solo si la persona acepta -->
+<script src="js/cookies.js" defer></script>
 <script>
   document.documentElement.classList.add('js');
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('reduced');
@@ -42,7 +36,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,500;12..96,600;12..96,700;12..96,800&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="preload" as="image" href="portada-balanza.webp">
+<link rel="preload" as="image" href="portada-balanza.webp" media="(min-width:768px)">
+<link rel="preload" as="image" href="portada-celular.webp" media="(max-width:767.98px)">
 
 <style>
 /* ================================================================
@@ -921,6 +916,26 @@ html.reduced .det-box{animation:none}
   .hero-art{position:relative;inset:auto;width:100vw;aspect-ratio:1/1.08;margin:.6rem calc(50% - 50vw) -1rem;justify-self:start;
     --izq:linear-gradient(#000,#000);--ver:linear-gradient(180deg,transparent 0,#000 12%,#000 78%,transparent 99%)}
 }
+
+/* ================================================================
+   PRIVACIDAD, FORMULARIOS Y PORTADA EN CELULAR
+   ================================================================ */
+[hidden]{display:none!important}
+.art-card picture,.art-card img{display:block;width:100%;height:100%}
+.art-card img{object-fit:cover;object-position:50% 0}
+.art-card video{position:absolute;inset:0;opacity:0;transition:opacity .5s}
+.art-card video.on{opacity:1}
+.acepto label{display:flex;align-items:center;gap:.7rem;min-height:44px;margin:0;font-size:.92rem;font-weight:500;cursor:pointer}
+.acepto label .req{margin:0}
+.form-group.acepto input{flex:none;width:22px;height:22px;padding:0;margin:0;accent-color:var(--gold)}
+.acepto a{color:#fff;text-underline-offset:3px}
+.form-ok button{background:none;border:0;padding:0;font:inherit;font-weight:700;color:#fff;text-decoration:underline;cursor:pointer}
+.jur-resp{margin-top:1.2rem;color:var(--soft);font-size:.95rem;line-height:1.8}.jur-resp b{color:#fff;font-weight:600}
+.about-grid .about-20{margin:1.3rem 0;font-family:var(--display);font-size:1.25rem;font-weight:600;line-height:1.35;letter-spacing:-.02em;color:var(--text)}
+.cred .cred-reg{color:var(--blue-ink);font-weight:700;font-size:.88rem;margin-bottom:.35rem}
+.foot-legal{display:flex;flex-wrap:wrap;gap:.4rem 1.4rem}
+.foot-legal a,.foot-legal button{background:none;border:0;padding:0;min-height:32px;display:inline-flex;align-items:center;font:inherit;color:var(--soft);text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.foot-legal a:hover,.foot-legal button:hover{color:#fff}
 </style>
 </head>
 <body>
@@ -1047,8 +1062,8 @@ setTimeout(function(){
         <a href="#services" class="btn btn-ghost magnetic">Explorar servicios</a>
       </div>
       <div class="hero-stats" data-hero>
-        <div><b>+20</b><span>Años de experiencia</span></div>
-        <div><b>MBA</b><span>EUDE · Madrid</span></div>
+        <div><b>+20</b><span>Años de experiencia del fundador</span></div>
+        <div><b>MBA</b><span>Título propio EUDE</span></div>
         <div><b>5</b><span>Áreas estratégicas</span></div>
       </div>
     </div>
@@ -1056,7 +1071,8 @@ setTimeout(function(){
     <div class="hero-art" id="heroArt">
       <div class="art-halo"></div>
       <div class="art-card" id="artCard">
-        <video id="heroVideo" src="portada-balanza.mp4" poster="portada-balanza.webp" width="736" height="864" autoplay muted loop playsinline preload="auto" aria-hidden="true" tabindex="-1"></video>
+        <picture><source media="(max-width:767.98px)" srcset="portada-celular.webp"><img src="portada-balanza.webp" alt="" width="736" height="864" fetchpriority="high"></picture>
+        <video id="heroVideo" data-src="portada-balanza.mp4" width="736" height="864" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video>
         <div class="art-shine"></div>
       </div>
     </div>
@@ -1067,11 +1083,11 @@ setTimeout(function(){
   <div class="wrap">
     <div class="doors-grid">
       <a class="door" href="#services" data-pane="C">
-        <img src="consultor.webp" alt="" loading="lazy" width="1400" height="933">
+        <img src="consultor.webp" alt="Christian Sánchez, consultor de ElhyAi Consultores, en su oficina" loading="lazy" width="1400" height="933">
         <div class="door-txt"><span class="mono">ElhyAi Consultores</span><h2>Quiero hacer crecer <em>mi empresa</em></h2><p>Estrategia, datos, inteligencia artificial y presencia digital.</p><span class="door-go">Ver servicios <svg class="ic"><use href="#i-arrow"/></svg></span></div>
       </a>
       <a class="door legal" href="#especialidades" data-pane="L">
-        <img src="retrato.webp" alt="" loading="lazy" width="1100" height="1100">
+        <img src="retrato.webp" alt="Abogado de ELHYAI Estudio Jurídico en su despacho" loading="lazy" width="1100" height="1100">
         <div class="door-txt"><span class="mono">ELHYAI Estudio Jurídico</span><h2>Necesito resolver un <em>problema legal</em></h2><p>Deudas, familia, trabajo, contratos, visas y más.</p><span class="door-go">Ver especialidades <svg class="ic"><use href="#i-arrow"/></svg></span></div>
       </a>
     </div>
@@ -1102,7 +1118,9 @@ setTimeout(function(){
     <div class="about-grid">
       <div data-reveal>
         <h2 class="h2" style="font-size:clamp(1.7rem,2.6vw,2.5rem);margin-bottom:1.2rem">Una firma de consultoría estratégica para la <em>era digital</em></h2>
-        <p>Nuestro enfoque metodológico combina el rigor académico de una formación internacional —MBA en EUDE Business School, Madrid— con más de dos décadas de experiencia práctica en diagnóstico empresarial, transformación de procesos y estrategia digital. Trabajamos con directivos y emprendedores que buscan tomar decisiones más inteligentes y construir organizaciones más eficientes y competitivas.</p>
+        <p>Nuestro enfoque metodológico combina el rigor académico de una formación internacional —MBA, título propio de EUDE Business School, Madrid— con la práctica en diagnóstico empresarial, transformación de procesos y estrategia digital. </p>
+        <p class="about-20">Respaldado por más de 20 años de experiencia profesional de su fundador.</p>
+        <p>Trabajamos con directivos y emprendedores que buscan tomar decisiones más inteligentes y construir organizaciones más eficientes y competitivas.</p>
       </div>
       <div class="pillars" data-reveal>
         <div class="pillar"><svg class="ic"><use href="#i-compass"/></svg><h3>Enfoque Estratégico</h3><p>Diagnóstico profundo y planes de acción orientados a resultados empresariales medibles.</p></div>
@@ -1125,7 +1143,8 @@ setTimeout(function(){
         <div class="cons-badge"><b><svg class="ic" style="width:30px;height:30px"><use href="#i-scale"/></svg></b><span>ELHYAI Estudio Jurídico<br>Asesoría jurídica integral</span></div>
       </div>
       <div data-reveal>
-        <p class="jur-lead">ELHYAI Estudio Jurídico nace del respaldo de ElhyAi Consultores, con más de 20 años acompañando a personas, familias y empresas en sus decisiones más importantes. Hoy esa trayectoria se traduce en criterio, solidez y compromiso en cada caso.</p>
+        <p class="jur-lead">ELHYAI Estudio Jurídico es la división legal de ElhyAi Consultores. Acompañamos a personas, familias y empresas con criterio, solidez y compromiso en cada caso.</p>
+        <p class="jur-resp"><b>Abogado responsable:</b> Abg. Reynaldo Palate</p>
         <div class="jur-mv">
           <div><span class="mono">Misión</span><p>Brindar asesoría y patrocinio jurídico integral con excelencia técnica, ética y cercanía humana, con soluciones legales claras, oportunas y estratégicas que protejan sus derechos, su patrimonio y su tranquilidad.</p></div>
           <div><span class="mono">Visión</span><p>Ser un estudio jurídico de referencia en el Ecuador por la confianza que generamos, la calidad de nuestro servicio y la innovación en la forma de ejercer el derecho.</p></div>
@@ -1350,7 +1369,7 @@ setTimeout(function(){
     <div class="label" data-reveal>Propuesta de valor</div>
     <h2 class="h2" data-reveal style="margin-top:1.2rem;max-width:900px">Más que un proveedor, su <em>socio estratégico</em></h2>
     <div class="counters">
-      <div class="counter"><b><span data-count="20">20</span><sup>+</sup></b><span>Años de experiencia profesional</span></div>
+      <div class="counter"><b><span data-count="20">20</span><sup>+</sup></b><span>Años de experiencia profesional de su fundador</span></div>
       <div class="counter"><b><span data-count="5">5</span></b><span>Áreas estratégicas</span></div>
       <div class="counter"><b><span data-count="9">9</span></b><span>Servicios especializados</span></div>
       <div class="counter"><b><span data-count="7">7</span></b><span>Certificados verificables</span></div>
@@ -1362,8 +1381,8 @@ setTimeout(function(){
       <div class="why-card" data-reveal><svg class="ic"><use href="#i-target"/></svg><h3>Optimización de recursos estratégicos</h3><p>Con una visión sistémica del negocio, identificamos dónde se pierde valor y rediseñamos la asignación de recursos para maximizar el retorno.</p></div>
     </div>
     <div class="diffs">
-      <div class="diff" data-reveal><div class="diff-num">01</div><div><h3>Formación internacional de primer nivel</h3><p>MBA en EUDE Business School (Madrid) y Máster en BI &amp; Big Data. El rigor académico al servicio de sus decisiones.</p></div></div>
-      <div class="diff" data-reveal><div class="diff-num">02</div><div><h3>+20 años de experiencia profesional aplicada</h3><p>Dos décadas resolviendo desafíos reales en estrategia, datos y transformación digital en empresas y organizaciones.</p></div></div>
+      <div class="diff" data-reveal><div class="diff-num">01</div><div><h3>Formación internacional de primer nivel</h3><p>MBA, título propio de EUDE Business School (Madrid), y Magíster en BI &amp; Big Data. El rigor académico al servicio de sus decisiones.</p></div></div>
+      <div class="diff" data-reveal><div class="diff-num">02</div><div><h3>Respaldado por más de 20 años de experiencia profesional de su fundador</h3><p>Experiencia aplicada a desafíos reales en estrategia, datos y transformación digital en empresas y organizaciones.</p></div></div>
       <div class="diff" data-reveal><div class="diff-num">03</div><div><h3>IA integrada en cada solución</h3><p>No solo asesoramos sobre inteligencia artificial: la aplicamos activamente en nuestras metodologías y entregables.</p></div></div>
     </div>
   </div>
@@ -1401,7 +1420,7 @@ setTimeout(function(){
         <div class="cons-role" data-reveal>MBA · Consultor Estratégico &amp; Especialista en Transformación Digital</div>
         <p class="cons-bio" data-reveal>Especialista en estrategia empresarial, inteligencia de negocios y transformación digital con formación ejecutiva internacional. Ha desarrollado su carrera en el cruce entre la gestión empresarial y la tecnología avanzada, liderando proyectos de analítica de datos, implementación de IA y modernización de procesos en empresas y emprendimientos de la región. Su metodología integra el pensamiento estratégico del MBA con la aplicación práctica de herramientas de Big Data, Business Intelligence e Inteligencia Artificial.</p>
         <div class="tags" data-reveal>
-          <span class="tag g">MBA · EUDE Business School</span>
+          <span class="tag g">MBA, título propio · EUDE Business School</span>
           <span class="tag g">+20 años de experiencia</span>
           <span class="tag">Business Intelligence</span>
           <span class="tag">Big Data Analytics</span>
@@ -1412,12 +1431,12 @@ setTimeout(function(){
         </div>
       </div>
     </div>
-    <div class="creds-title" data-reveal>Formación académica internacional</div>
+    <div class="creds-title" data-reveal>Formación académica</div>
     <div class="creds">
-      <div class="cred" data-reveal><svg class="ic"><use href="#i-award"/></svg><div><h3>MBA — Master en Administración y Dirección de Empresas</h3><p>EUDE Business School · Madrid, España. Formación ejecutiva de primer nivel con enfoque en estrategia, dirección y liderazgo empresarial internacional.</p></div></div>
+      <div class="cred" data-reveal><svg class="ic"><use href="#i-award"/></svg><div><h3>MBA — Master en Administración y Dirección de Empresas</h3><p>Título propio de EUDE Business School · Madrid, España. Formación ejecutiva de primer nivel con enfoque en estrategia, dirección y liderazgo empresarial internacional.</p></div></div>
       <div class="cred" data-reveal><svg class="ic"><use href="#i-chip"/></svg><div><h3>2 Seminarios Internacionales — Inteligencia Artificial</h3><p>Madrid, España. IA aplicada a los modelos de negocio: automatización, decisiones algorítmicas y estrategia competitiva en la era digital.</p></div></div>
-      <div class="cred b" data-reveal><svg class="ic"><use href="#i-chart"/></svg><div><h3>Máster en Sistemas de Información</h3><p>Mención en Business Intelligence &amp; Big Data Analytics. Análisis avanzado de datos, modelado de información y toma de decisiones orientada a resultados.</p></div></div>
-      <div class="cred b" data-reveal><svg class="ic"><use href="#i-msg"/></svg><div><h3>Licenciado en Comunicación Social</h3><p>Formación en comunicación estratégica y organizacional, aplicada en consultoría de marca, narrativa corporativa y gestión del cambio.</p></div></div>
+      <div class="cred b" data-reveal><svg class="ic"><use href="#i-chart"/></svg><div><h3>Magíster en Sistemas de Información</h3><p class="cred-reg">Universidad Estatal de Milagro · Registrado en SENESCYT</p><p>Mención en Inteligencia de Negocios y Analítica de Datos Masivos. Análisis avanzado de datos, modelado de información y toma de decisiones orientada a resultados.</p></div></div>
+      <div class="cred b" data-reveal><svg class="ic"><use href="#i-msg"/></svg><div><h3>Licenciado en Ciencias de la Comunicación Social</h3><p class="cred-reg">Universidad Estatal de Milagro · Registrado en SENESCYT</p><p>Mención en Periodismo. Formación en comunicación estratégica y organizacional, aplicada en consultoría de marca, narrativa corporativa y gestión del cambio.</p></div></div>
       <div class="cred b" data-reveal><svg class="ic"><use href="#i-search"/></svg><div><h3>Especialista en IA &amp; Big Data Empresarial</h3><p>Implementación práctica de inteligencia artificial y analítica avanzada en procesos empresariales críticos.</p></div></div>
     </div>
   </div>
@@ -1506,11 +1525,16 @@ setTimeout(function(){
         </div>
         <div class="form-group"><label>Hora</label><div class="jslots" id="a-slots"></div></div>
         <div class="form-row">
-          <div class="form-group"><label for="a-nom">Nombre</label><input id="a-nom" autocomplete="name" placeholder="Nombre y apellido" aria-describedby="e-nom"><p class="err" id="e-nom" role="alert"></p></div>
+          <div class="form-group"><label for="a-nom">Nombre <span class="req">*</span></label><input id="a-nom" autocomplete="name" placeholder="Nombre y apellido" aria-describedby="e-nom"><p class="err" id="e-nom" role="alert"></p></div>
+          <div class="form-group"><label for="a-cel">Celular / WhatsApp <span class="req">*</span></label><input id="a-cel" type="tel" autocomplete="tel" placeholder="+593 99 000 0000" aria-describedby="e-cel"><p class="err" id="e-cel" role="alert"></p></div>
+        </div>
+        <div>
           <div class="form-group"><label for="a-area">Tema</label><select id="a-area"></select></div>
         </div>
-        <a class="btn btn-gold form-btn" id="a-send" href="https://wa.me/593998132205" target="_blank" rel="noopener">Solicitar cita por WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></a>
+        <div class="form-group acepto"><label for="a-priv"><input type="checkbox" id="a-priv" aria-describedby="e-apriv"><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> <span class="req">*</span></span></label><p class="err" id="e-apriv" role="alert"></p></div>
+        <button class="btn btn-gold form-btn" type="button" id="a-send">Solicitar cita por WhatsApp <svg class="ic"><use href="#i-arrow"/></svg></button>
         <p class="jnote">Horario de lunes a viernes, 09:00 a 12:00 y 15:00 a 17:00. Le confirmamos la cita por WhatsApp.</p>
+        <div class="form-ok" id="a-ok" role="status"></div>
       </div>
     </div>
   </div>
@@ -1533,17 +1557,9 @@ setTimeout(function(){
         </div>
       </div>
       <div class="contact-form" data-reveal>
-        <div class="form-row">
-          <div class="form-group"><label for="f-nombre">Nombre completo <span class="req">*</span></label><input id="f-nombre" autocomplete="name" type="text" placeholder="Su nombre y apellido" aria-describedby="e-nombre"><p class="err" id="e-nombre" role="alert"></p></div>
-          <div class="form-group"><label for="f-correo">Correo electrónico <span class="req">*</span></label><input id="f-correo" autocomplete="email" type="email" placeholder="nombre@correo.com" aria-describedby="e-correo"><p class="err" id="e-correo" role="alert"></p></div>
-        </div>
-        <div class="form-row">
-          <div class="form-group"><label for="f-telefono">Teléfono / WhatsApp</label><input id="f-telefono" autocomplete="tel" type="tel" placeholder="+593 99 000 0000"></div>
-          <div class="form-group"><label for="f-empresa">Empresa <span id="empReq"><span class="req">*</span></span></label><input id="f-empresa" autocomplete="organization" type="text" placeholder="Nombre de su empresa" aria-describedby="e-empresa"><p class="err" id="e-empresa" role="alert"></p></div>
-        </div>
         <div class="form-group">
-          <label for="f-area">¿En qué le ayudamos?</label>
-          <select id="f-area">
+          <label for="f-area">¿En qué le ayudamos? <span class="req">*</span></label>
+          <select id="f-area" aria-describedby="e-area">
             <option value="">Seleccione un tema...</option>
             <option>Estrategia Empresarial</option>
             <option>Analítica de Datos & Business Intelligence</option>
@@ -1562,10 +1578,20 @@ setTimeout(function(){
               <option>Jurídico · Plus de asesoría legal</option>
             </optgroup>
           </select>
+          <p class="err" id="e-area" role="alert"></p>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="f-nombre">Nombre completo <span class="req">*</span></label><input id="f-nombre" autocomplete="name" type="text" placeholder="Su nombre y apellido" aria-describedby="e-nombre"><p class="err" id="e-nombre" role="alert"></p></div>
+          <div class="form-group"><label for="f-correo">Correo electrónico <span class="req">*</span></label><input id="f-correo" autocomplete="email" type="email" placeholder="nombre@correo.com" aria-describedby="e-correo"><p class="err" id="e-correo" role="alert"></p></div>
+        </div>
+        <div class="form-row">
+          <div class="form-group"><label for="f-telefono">Teléfono / WhatsApp</label><input id="f-telefono" autocomplete="tel" type="tel" placeholder="+593 99 000 0000"></div>
+          <div class="form-group" id="g-empresa" hidden><label for="f-empresa">Empresa <span class="req">*</span></label><input id="f-empresa" autocomplete="organization" type="text" placeholder="Nombre de su empresa" aria-describedby="e-empresa"><p class="err" id="e-empresa" role="alert"></p></div>
         </div>
         <div class="form-group"><label for="f-mensaje">Cuéntenos qué necesita <span class="req">*</span></label><textarea id="f-mensaje" rows="4" placeholder="Ej.: quiero automatizar la cobranza de mi negocio." aria-describedby="e-mensaje"></textarea><p class="err" id="e-mensaje" role="alert"></p></div>
+        <div class="form-group acepto"><label for="f-priv"><input type="checkbox" id="f-priv" aria-describedby="e-fpriv"><span>He leído y acepto la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a> <span class="req">*</span></span></label><p class="err" id="e-fpriv" role="alert"></p></div>
         <button class="btn btn-gold form-btn" type="button" id="f-send" onclick="handleForm()">Solicitar diagnóstico gratis <svg class="ic"><use href="#i-arrow"/></svg></button>
-        <p class="jnote">Se abrirá WhatsApp con su mensaje listo. Usted lo revisa y lo envía.</p>
+        <p class="jnote">Se abrirá WhatsApp con su mensaje listo: usted lo revisa y lo envía.</p>
         <div class="form-ok" id="f-ok" role="status"></div>
       </div>
     </div>
@@ -1584,11 +1610,11 @@ setTimeout(function(){
       <div class="foot-links">
         <div><b>Navegación</b><a href="#about">Nosotros</a><a href="#services">Servicios</a><a href="#proyectos">Proyectos</a><a href="#certificaciones">Certificaciones</a></div>
         <div><b>Estudio Jurídico</b><a href="#juridico">La división</a><a href="#especialidades">Especialidades</a><a href="#agenda">Agendar cita</a><a href="https://wa.me/593998132205" target="_blank" rel="noopener">WhatsApp jurídico</a></div>
-        <div><b>Redes</b><a href="https://www.linkedin.com/in/esancheza" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@elhychristiansanchezarreag5811" target="_blank" rel="noopener">YouTube</a><a href="https://wa.me/593992530995" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:info@elhyai.com">Email</a></div>
+        <div><b>Redes</b><a href="https://www.linkedin.com/in/elhyai" target="_blank" rel="noopener">LinkedIn</a><a href="https://www.youtube.com/@elhychristiansanchezarreag5811" target="_blank" rel="noopener">YouTube</a><a href="https://www.facebook.com/profile.php?id=61588681547771" target="_blank" rel="noopener">Facebook</a><a href="https://www.tiktok.com/@milagroconecta" target="_blank" rel="noopener">TikTok</a><a href="https://wa.me/593992530995" target="_blank" rel="noopener">WhatsApp</a><a href="mailto:info@elhyai.com">Email</a></div>
       </div>
     </div>
     <div class="foot-giant" aria-hidden="true">Elhy<span>Ai</span></div>
-    <div class="foot-copy"><span>© 2026 ElhyAi Consultores &amp; Educación Digital · Todos los derechos reservados</span><span>Milagro, Ecuador</span></div>
+    <div class="foot-copy"><span>© 2026 ElhyAi Consultores &amp; Educación Digital · Todos los derechos reservados</span><span class="foot-legal"><a href="privacidad.html">Política de privacidad</a><button type="button" data-cookies>Configurar cookies</button></span><span>Milagro, Ecuador</span></div>
   </div>
 </footer>
 
@@ -1806,9 +1832,30 @@ hamburgerBtn.addEventListener('click',function(e){e.stopPropagation();setMenu(!m
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&mobileMenu.classList.contains('open')){setMenu(false);hamburgerBtn.focus();}});
 document.querySelectorAll('.menu-link').forEach(function(l){l.addEventListener('click',function(){setMenu(false);});});
 
+// Copia al correo con Formspree: apagada mientras FORMSPREE_ID esté vacío. Antes de activarla, agregar Formspree a privacidad.html.
+const FORMSPREE_ID='';
+function copiaCorreo(datos){
+  if(!FORMSPREE_ID)return;
+  try{fetch('https://formspree.io/f/'+FORMSPREE_ID,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify(datos),keepalive:true}).catch(()=>{});}catch(e){}
+}
+// Medición: solo si aceptó las cookies y sin datos personales.
+function medir(origen,legal){
+  if(window.elhyMedir)window.elhyMedir('contacto_whatsapp',{origen:origen,area:legal?'juridico':'consultoria'});
+}
+function avisoWhatsApp(id,url){
+  const ok=document.getElementById(id);
+  ok.innerHTML='Su mensaje está listo en WhatsApp. Si no se abrió, <button type="button">toque aquí para abrirlo</button>.';
+  ok.querySelector('button').onclick=()=>window.open(url,'_blank');ok.classList.add('on');
+}
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href*="wa.me/"]');if(!a)return;
+  const lugar=[['.wa-float','boton_flotante'],['#elhy-chat-window','asistente'],['#det','ventana_detalle'],['.proj','proyecto'],['.contact','contacto'],['footer','pie']].find(x=>a.closest(x[0]));
+  medir(lugar?lugar[1]:'enlace',a.href.includes('593998132205'));
+});
+
 // Formulario de diagnóstico → WhatsApp
 function setErr(id,msg){
-  const el=document.getElementById('f-'+id),e=document.getElementById('e-'+id);
+  const el=document.getElementById(id==='fpriv'?'f-priv':'f-'+id),e=document.getElementById('e-'+id);
   e.textContent=msg||'';e.classList.toggle('on',!!msg);
   if(msg)el.setAttribute('aria-invalid','true');else el.removeAttribute('aria-invalid');
 }
@@ -1818,24 +1865,35 @@ function handleForm(){
   const area=document.getElementById('f-area').value;
   const legal=area.startsWith('Jurídico');
   const errs={
+    area:area?'':'Elija en qué le ayudamos.',
     nombre:nombre?'':'Escriba su nombre.',
     correo:!correo?'Escriba su correo.':(/^\S+@\S+\.\S+$/.test(correo)?'':'Revise el correo: falta la @ o el dominio.'),
     empresa:legal||empresa?'':'Escriba el nombre de su empresa o negocio.',
-    mensaje:mensaje?'':'Cuéntenos brevemente qué necesita.'
+    mensaje:mensaje?'':'Cuéntenos brevemente qué necesita.',
+    fpriv:document.getElementById('f-priv').checked?'':'Marque la casilla para continuar.'
   };
   Object.keys(errs).forEach(k=>setErr(k,errs[k]));
   const first=Object.keys(errs).find(k=>errs[k]);
-  if(first){document.getElementById('f-'+first).focus();return;}
-  const text=legal?`Hola, me contacto desde el sitio web de ElhyAi para una *consulta con el Estudio Jurídico*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}${empresa?'\n*Empresa:* '+empresa:''}\n*Tema:* ${area.replace('Jurídico · ','')}\n\n*Mi situación:*\n${mensaje}`:`Hola Christian, me contacto desde su sitio web para solicitar Gratis un *diagnóstico empresarial*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}\n*Empresa:* ${empresa}${area?'\n*Área de interés:* '+area:''}\n\n*Descripción del desafío:*\n${mensaje}\n\nQuedo a la espera de su respuesta. ¡Gracias!`;
+  if(first){document.getElementById(first==='fpriv'?'f-priv':'f-'+first).focus();return;}
+  const text=legal?`Hola, me contacto desde el sitio web de ElhyAi para una *consulta con el Estudio Jurídico*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}\n*Tema:* ${area.replace('Jurídico · ','')}\n\n*Mi situación:*\n${mensaje}`:`Hola Christian, me contacto desde su sitio web para solicitar Gratis un *diagnóstico empresarial*.\n\n*Nombre:* ${nombre}\n*Correo:* ${correo}${telefono?'\n*Teléfono:* '+telefono:''}\n*Empresa:* ${empresa}${area?'\n*Área de interés:* '+area:''}\n\n*Descripción del desafío:*\n${mensaje}\n\nQuedo a la espera de su respuesta. ¡Gracias!`;
   const url='https://wa.me/'+(legal?'593998132205':'593992530995')+'?text='+encodeURIComponent(text);
   // Se abre dentro del mismo clic para que el navegador no lo bloquee; los datos no se borran.
   window.open(url,'_blank');
-  const ok=document.getElementById('f-ok');
-  ok.innerHTML='Su mensaje está listo en WhatsApp. Si no se abrió, <a target="_blank" rel="noopener">toque aquí para abrirlo</a>.';
-  ok.querySelector('a').href=url;ok.classList.add('on');
+  medir('formulario',legal);
+  // En consultas legales el correo no lleva el relato del caso: eso va solo por WhatsApp.
+  copiaCorreo(Object.assign({_subject:legal?'Consulta legal desde la web':'Diagnóstico desde la web',tema:area,nombre:nombre,email:correo,telefono:telefono||'No indicado'},legal?{}:{empresa:empresa,mensaje:mensaje}));
+  avisoWhatsApp('f-ok',url);
 }
 ['nombre','correo','empresa','mensaje'].forEach(id=>document.getElementById('f-'+id).addEventListener('input',()=>setErr(id,'')));
-document.getElementById('f-area').addEventListener('change',e=>{const l=e.target.value.startsWith('Jurídico');document.getElementById('empReq').textContent=l?'(opcional)':'*';if(l)setErr('empresa','');});
+document.getElementById('f-priv').addEventListener('change',()=>setErr('fpriv',''));
+// "Empresa" se pide solo en temas de consultoría.
+function verEmpresa(){
+  const a=document.getElementById('f-area').value,legal=a.startsWith('Jurídico');
+  document.getElementById('g-empresa').hidden=!a||legal;
+  if(a)setErr('area','');if(legal)setErr('empresa','');
+}
+document.getElementById('f-area').addEventListener('change',verEmpresa);
+addEventListener('pageshow',verEmpresa);verEmpresa();
 
 // Pedido de servicios → WhatsApp
 const SERVICES=[
@@ -1869,6 +1927,7 @@ function sendOrderToWhatsApp(){
   if(selected.size===0)return;
   const list=[...selected].map(i=>`  • ${SERVICES[i].icon} ${SERVICES[i].name}`).join('\n');
   const text=`Hola Christian, me contacto desde su sitio web y estoy interesado en los siguientes servicios:\n\n${list}\n\nMe gustaría recibir más información y una cotización. ¡Gracias!`;
+  medir('carrito_consultoria',false);
   window.open('https://wa.me/593992530995?text='+encodeURIComponent(text),'_blank');
 }
 </script>
@@ -1966,6 +2025,7 @@ function sendOrderToWhatsApp(){
     }else if(b.id==='detCaso'){
       const m=[...body.querySelectorAll('.det-case input:checked')].map(x=>CASOS[x.value][0]);
       if(!m.length){$('detErr').textContent='Marque al menos una opción para consultar su caso.';return;}
+      medir('caso_deudas',true);
       window.open(wa(WAL,'Hola, me contacto desde el sitio web de ElhyAi. Quiero consultar mi caso:\n\n'+m.map(x=>'  • '+x).join('\n')+'\n\n¿Me pueden orientar?'),'_blank');
     }
   });
@@ -1994,7 +2054,7 @@ function sendOrderToWhatsApp(){
     dashboards:"Diseñamos dashboards ejecutivos y herramientas de Business Intelligence personalizadas: tableros de control en tiempo real, KPIs estratégicos, analítica predictiva y visualización de datos para la toma de decisiones directiva.",
     web:"Desarrollamos sitios web corporativos modernos y de alto rendimiento: diseño profesional, identidad de marca, optimización de conversiones y plataformas digitales alineadas a los objetivos de su organización.",
     transformacion:"Acompañamos el proceso de transformación digital de su empresa: digitalización de procesos, modernización operativa, adopción de tecnología y gestión del cambio para construir una organización más eficiente y competitiva.",
-    consultoria:"Ofrecemos consultoría estratégica empresarial con un enfoque basado en datos y más de 20 años de experiencia. Combinamos metodología MBA con herramientas de BI, Big Data e Inteligencia Artificial.",
+    consultoria:"Ofrecemos consultoría estratégica empresarial con un enfoque basado en datos. ElhyAi está respaldado por más de 20 años de experiencia profesional de su fundador. Combinamos metodología MBA con herramientas de BI, Big Data e Inteligencia Artificial.",
     contacto:"Puede contactarnos directamente:\n📱 WhatsApp: +593 99 253 0995\n✉️ Email: info@elhyai.com\n📍 Milagro, Guayas, Ecuador\n\nO use el botón de WhatsApp aquí abajo para una respuesta inmediata.",
     cartera:"Diseñamos estrategias y procesos profesionales para mejorar la recuperación de cartera, optimizar el flujo de caja y gestionar deuda de manera eficiente para su organización.",
     diagnostico:"El diagnóstico empresarial integral evalúa procesos, tecnología, datos y estrategia de su organización, entregando una hoja de ruta personalizada con las mejoras priorizadas por impacto y viabilidad.",
@@ -2089,8 +2149,12 @@ function sendOrderToWhatsApp(){
     const fab=$('#elhy-chat-fab'),hero=$('#home');let last=scrollY;
     const upd=()=>{const y=scrollY,movil=innerWidth<=900,forms=['#contact','#agenda'].some(q=>{const r=$(q).getBoundingClientRect();return r.top<innerHeight*.7&&r.bottom>innerHeight*.3;});
       if(Math.abs(y-last)<4&&y>0)return;
-      fab.classList.toggle('off',y<hero.offsetHeight*.7||(movil&&(y>last||forms)));$('.wa-float').classList.toggle('off',movil&&forms);last=y;};
+      fab.classList.toggle('off',y<hero.offsetHeight*.7||(movil&&(y>last||forms)));last=y;};
     fab.classList.add('off');addEventListener('scroll',upd,{passive:true});
+    // El botón de WhatsApp se aparta en los formularios (celular) y cuando taparía las cifras de la portada.
+    const wf=$('.wa-float'),cifras=$('.hero-stats');
+    const aparta=()=>{const forms=innerWidth<=900&&['#contact','#agenda'].some(q=>{const r=$(q).getBoundingClientRect();return r.top<innerHeight*.7&&r.bottom>innerHeight*.3;}),r=cifras.getBoundingClientRect(),b=wf.querySelector('.wa-float-btn'),t=innerHeight-b.offsetHeight-32;wf.classList.toggle('off',forms||(innerWidth<=900&&r.bottom>t&&r.top<innerHeight));};
+    aparta();addEventListener('scroll',aparta,{passive:true});addEventListener('resize',aparta);addEventListener('load',aparta);
   })();
   const links=$$('.nav-links a');
   const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>{const on=a.getAttribute('href')==='#'+en.target.id;a.classList.toggle('here',on);on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current');});}),{rootMargin:'-45% 0px -50% 0px'});
@@ -2153,7 +2217,10 @@ function sendOrderToWhatsApp(){
   /* ---------- Hero: video de fondo (se detiene fuera de pantalla) ---------- */
   (function(){
     const v=$('#heroVideo');if(!v)return;
-    if(reduced){v.removeAttribute('autoplay');v.pause();return;}
+    // En celular, con ahorro de datos o movimiento reducido queda la imagen fija y el video no se descarga.
+    const datos=navigator.connection&&navigator.connection.saveData;
+    if(reduced||datos||!matchMedia('(min-width:768px) and (min-height:500px)').matches)return;
+    v.addEventListener('playing',()=>v.classList.add('on'),{once:true});v.src=v.dataset.src;
     const play=()=>{const p=v.play();if(p)p.catch(()=>{});};
     if('IntersectionObserver' in window)new IntersectionObserver(es=>{es[es.length-1].isIntersecting?play():v.pause();}).observe(v);
   })();
@@ -2377,6 +2444,7 @@ function sendOrderToWhatsApp(){
   window.sendLegalOrder=function(){
     if(!selJ.size)return;
     const list=[...selJ].map(id=>'  • '+nameJ(id)).join('\n');
+    medir('carrito_juridico',true);
     window.open('https://wa.me/'+WAL+'?text='+encodeURIComponent('Hola, me contacto desde el sitio web de ElhyAi. Me interesan estos servicios del Estudio Jurídico:\n\n'+list+'\n\n¿Me pueden enviar una propuesta?'),'_blank');
   };
   /* agenda */
@@ -2386,19 +2454,30 @@ function sendOrderToWhatsApp(){
   const H=['09:00','10:00','11:00','12:00','15:00','16:00','17:00'];let hora='10:00';
   $('a-slots').innerHTML=H.map(h=>`<button type="button" data-h="${h}" aria-pressed="${h===hora}">${h}</button>`).join('');
   $('a-area').innerHTML=`<optgroup label="Personas">${J.p.map(x=>`<option value="${x[0]}">${esc(x[2])}</option>`).join('')}</optgroup><optgroup label="Empresas">${J.e.map(x=>`<option value="${x[0]}">${esc(x[2])}</option>`).join('')}</optgroup><option value="plus">Plus de asesoría legal</option><option value="otro">Otro asunto</option>`;
+  let citaUrl='',citaDatos={};
   function ag(){
     const v=$('a-fecha').value;let f='—';if(v){const[y,m,d]=v.split('-').map(Number);f=new Date(y,m-1,d).toLocaleDateString('es-EC',{weekday:'long',day:'numeric',month:'long'});}
     const a=$('a-area').value==='otro'?'Otro asunto':nameJ($('a-area').value);
-    $('a-send').href='https://wa.me/'+WAL+'?text='+encodeURIComponent(`Hola, quisiera agendar una cita con ELHYAI Estudio Jurídico.\nNombre: ${$('a-nom').value.trim()||'—'}\nFecha: ${f}\nHora: ${hora}\nModalidad: ${$('a-mod').value}\nTema: ${a}`);
+    citaDatos={_subject:'Solicitud de cita desde la web',nombre:$('a-nom').value.trim(),celular:$('a-cel').value.trim(),fecha:f,hora:hora,modalidad:$('a-mod').value,tema:a};
+    citaUrl='https://wa.me/'+WAL+'?text='+encodeURIComponent(`Hola, quisiera agendar una cita con ELHYAI Estudio Jurídico.\nNombre: ${$('a-nom').value.trim()||'—'}\nCelular: ${$('a-cel').value.trim()||'—'}\nFecha: ${f}\nHora: ${hora}\nModalidad: ${$('a-mod').value}\nTema: ${a}`);
   }
   $('a-slots').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;hora=b.dataset.h;[...$('a-slots').children].forEach(x=>x.setAttribute('aria-pressed',x===b));ag();});
-  ['a-fecha','a-mod','a-nom','a-area'].forEach(id=>{$(id).addEventListener('input',ag);$(id).addEventListener('change',ag);});
+  ['a-fecha','a-mod','a-nom','a-cel','a-area'].forEach(id=>{$(id).addEventListener('input',ag);$(id).addEventListener('change',ag);});
   ag();
   const err=(id,m)=>{$('e-'+id).textContent=m;$('e-'+id).classList.toggle('on',!!m);};
   const revFecha=()=>{const v=$('a-fecha').value;let m='';if(!v)m='Elija una fecha.';else{const[y,mo,d]=v.split('-').map(Number);if(libre(new Date(y,mo-1,d)))m='Ese día no atendemos. Elija un día laborable, de lunes a viernes.';}err('fecha',m);return !m;};
   $('a-fecha').addEventListener('change',revFecha);
   $('a-nom').addEventListener('input',()=>err('nom',''));
-  $('a-send').addEventListener('click',e=>{const f=revFecha(),n=!!$('a-nom').value.trim();if(!n)err('nom','Escriba su nombre para agendar.');if(!f||!n){e.preventDefault();$(n?'a-fecha':'a-nom').focus();}});
+  $('a-cel').addEventListener('input',()=>err('cel',''));
+  $('a-priv').addEventListener('change',()=>err('apriv',''));
+  $('a-send').addEventListener('click',()=>{
+    const f=revFecha(),n=!!$('a-nom').value.trim(),p=$('a-priv').checked,c=$('a-cel').value.replace(/\D/g,'').length>=9;
+    if(!n)err('nom','Escriba su nombre para agendar.');
+    if(!c)err('cel',$('a-cel').value.trim()?'Revise el número: faltan dígitos.':'Escriba su celular para confirmarle la cita.');
+    if(!p)err('apriv','Marque la casilla para continuar.');
+    if(!f||!n||!c||!p){$(!f?'a-fecha':!n?'a-nom':!c?'a-cel':'a-priv').focus();return;}
+    ag();window.open(citaUrl,'_blank');medir('cita',true);copiaCorreo(citaDatos);avisoWhatsApp('a-ok',citaUrl);
+  });
   /* simulador */
   let sys='fr';
   const money=n=>'$'+n.toLocaleString('es-EC',{minimumFractionDigits:2,maximumFractionDigits:2});
